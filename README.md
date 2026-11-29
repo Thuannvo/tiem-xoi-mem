@@ -1,113 +1,83 @@
 # Trang đăng ký — Tiệm Xôi Mềm
 
-Trang tĩnh, không cần server. Dữ liệu đăng ký lưu ở Supabase. Hosting ở GitHub Pages. Cả hai đều miễn phí.
+**Trang đang chạy: https://thuannvo.github.io/tiem-xoi-mem/**
 
-**File trong này:**
-
-| File | Việc của nó |
-|---|---|
-| `index.html` | Toàn bộ trang web |
-| `config.js` | **File duy nhất bạn cần sửa** — key Supabase, số tài khoản, Zalo |
-| `supabase.sql` | Dán vào Supabase để tạo bảng |
-| `README.md` | File bạn đang đọc |
-
-Tổng thời gian làm lần đầu: khoảng 30–40 phút.
+Trang tĩnh, không cần server. Dữ liệu đăng ký lưu ở Supabase. Hosting GitHub Pages. Cả hai miễn phí.
 
 ---
 
-## Bước 1 — Tạo nơi lưu dữ liệu (Supabase)
+## Đã làm xong (không cần động vào)
 
-1. Vào `supabase.com`, đăng ký bằng tài khoản GitHub hoặc email. Chọn **Free**.
-2. Bấm **New project**.
-   - Name: `tiem-xoi-mem`
-   - Database password: tự đặt, **lưu lại ở nơi an toàn** (bạn sẽ ít dùng nhưng mất là mệt)
-   - Region: chọn **Southeast Asia (Singapore)** — gần Việt Nam nhất, trang chạy nhanh hơn
-3. Chờ khoảng 2 phút cho project chạy xong.
-4. Menu bên trái → **SQL Editor** → **New query**. Mở file `supabase.sql`, copy toàn bộ, dán vào, bấm **Run**.
-5. Vào **Table Editor** → thấy bảng `dang_ky`. Kiểm tra góc trên phải có chữ **RLS enabled**. Nếu ghi *disabled* thì chạy lại file SQL.
-6. Menu bên trái → **Project Settings** → **API**. Copy 2 giá trị:
-   - **Project URL** → dán vào `SUPABASE_URL` trong `config.js`
-   - **anon public** key → dán vào `SUPABASE_ANON_KEY` trong `config.js`
+- Project Supabase `tiem-xoi-mem-web`, đặt ở Singapore
+- Bảng `dang_ky`, đã bật RLS, chỉ có **một** policy: cho phép GHI, **không** cho phép ĐỌC
+- Đã test thật: người lạ gửi được đăng ký, nhưng đọc trả về rỗng
+- `config.js` đã nối sẵn với Supabase
+- Repo GitHub + GitHub Pages đã bật, trang đã sống
 
-> **Về chuyện bảo mật:** anon key để lộ công khai là bình thường và đúng thiết kế — nhưng **chỉ khi** RLS bật và chỉ cho phép ghi vào. File `supabase.sql` đã làm đúng việc đó: khách gửi được đăng ký, nhưng không ai đọc được danh sách. Đừng bao giờ dán **service_role key** vào `config.js` — key đó mở toàn bộ dữ liệu.
+## Việc còn lại của bạn
 
----
+| # | Việc | Ở đâu |
+|---|---|---|
+| 1 | Điền Zalo, email, số tài khoản | `config.js` |
+| 2 | Viết lại mục "Tôi là ai" bằng giọng của mình | `index.html` |
+| 3 | Thêm 3–4 ảnh bếp thật | `index.html` |
+| 4 | Đọc lại chính sách hoàn tiền trong FAQ | `index.html` |
+| 5 | Gắn tên miền riêng | GitHub Settings → Pages |
 
-## Bước 2 — Điền `config.js`
-
-Mở `config.js`, thay hết những chỗ ghi `THAY-BANG...`:
-
-- `SUPABASE_URL` và `SUPABASE_ANON_KEY` — từ bước 1
-- `ZALO_SO`, `EMAIL` — của bạn
-- `BANK` — tên ngân hàng, số tài khoản, chủ tài khoản
-- `SUAT_CON_LAI` — số suất đợt đầu còn trống. Sửa mỗi khi có người chốt. Để `0` thì trang tự ẩn khối "suất đợt đầu".
-
-Xong bước này, mở `index.html` bằng Chrome để xem thử. Form sẽ chạy thật luôn — thử gửi một đăng ký giả, rồi vào Supabase Table Editor xem có dòng mới không. Có là xong phần khó nhất.
+**Cách sửa file:** vào https://github.com/Thuannvo/tiem-xoi-mem → bấm vào file → icon bút chì → sửa → **Commit changes**. Khoảng 1 phút sau trang tự cập nhật.
 
 ---
 
-## Bước 3 — Đưa lên mạng (GitHub Pages)
+## Xem ai đã đăng ký
 
-1. Vào `github.com`, đăng ký nếu chưa có.
-2. Bấm **New repository**:
-   - Name: `tiem-xoi-mem`
-   - Chọn **Public** (GitHub Pages bản miễn phí cần public)
-   - **Không** tích "Add a README file"
-3. Ở trang repo vừa tạo, bấm **uploading an existing file**, kéo cả 4 file vào, bấm **Commit changes**.
-4. Vào tab **Settings** → **Pages** (menu bên trái):
-   - Source: **Deploy from a branch**
-   - Branch: **main** · Folder: **/ (root)** → **Save**
-5. Chờ 1–2 phút. Trang của bạn sẽ ở:
-   `https://<tên-github-của-bạn>.github.io/tiem-xoi-mem/`
+https://supabase.com/dashboard/project/kincuqabjkipjnfojmqd/editor → bảng `dang_ky`
 
-Sau này muốn sửa chữ hay giá: vào GitHub, bấm vào file, bấm icon bút chì, sửa, Commit. Khoảng 1 phút sau trang tự cập nhật.
+Mở bằng điện thoại và thêm vào màn hình chính như một app. Mỗi ngày mở xem một lần. Với 3 suất đợt đầu thì vậy là đủ.
+
+Cột `trang_thai` để bạn tự quản: `moi` → `da_chuyen_khoan` → `da_hoc` (hoặc `huy`). Sửa trực tiếp trong bảng.
+
+**Email tự động:** chưa bật, và chưa cần. Khi nào mỗi ngày vài đăng ký thì dùng Supabase Database Webhooks — nhắn tôi, tôi dựng tiếp. Giờ thêm vào chỉ là thêm một thứ có thể hỏng.
 
 ---
 
-## Bước 4 — Gắn tên miền riêng (nên làm trước khi chạy quảng cáo)
+## Gắn tên miền riêng
 
-Link `github.io` dùng tạm được, nhưng tên miền riêng đáng tin hơn nhiều khi bạn bán lớp 12 triệu.
+Link `github.io` dùng tạm được, nhưng tên miền riêng đáng tin hơn hẳn khi bán lớp 12 triệu.
 
-1. Mua tên miền (`tiemxoimem.com` hoặc `.vn`). Chỗ mua: Namecheap, Cloudflare, hoặc nhà cung cấp Việt Nam.
-2. Ở trang quản lý DNS của tên miền, thêm:
-
-   **4 bản ghi A** — Name `@`, trỏ tới:
+1. Mua tên miền (Namecheap, Cloudflare, hoặc nhà cung cấp Việt Nam).
+2. Ở trang quản lý DNS, thêm **4 bản ghi A** — Name `@`:
    ```
    185.199.108.153
    185.199.109.153
    185.199.110.153
    185.199.111.153
    ```
-   **1 bản ghi CNAME** — Name `www`, trỏ tới `<tên-github-của-bạn>.github.io`
-
-3. Về GitHub → **Settings** → **Pages** → **Custom domain**, điền tên miền, **Save**.
+   và **1 bản ghi CNAME** — Name `www` → `thuannvo.github.io`
+3. GitHub → Settings → Pages → **Custom domain** → điền tên miền → Save.
 4. Chờ DNS cập nhật (15 phút đến vài giờ), rồi tích **Enforce HTTPS**.
 
 ---
 
-## Nhận được đăng ký thì làm gì
+## Bảo mật — đọc một lần rồi thôi
 
-**Cách đơn giản nhất, không cần cài gì:** mở Supabase trên điện thoại, vào Table Editor → `dang_ky`, thêm vào màn hình chính như một app. Mỗi ngày mở xem một lần. Với 3 suất đợt đầu thì cách này là đủ, và không có gì để hỏng.
+Trang web dùng **publishable key** (`sb_publishable_...`). Key này công khai là đúng thiết kế — nhưng **chỉ an toàn vì** bảng đã bật RLS và chỉ cho phép ghi.
 
-Cột `trang_thai` để bạn tự quản: `moi` → `da_chuyen_khoan` → `da_hoc` (hoặc `huy`). Sửa trực tiếp trong bảng.
+Hai điều tuyệt đối không làm:
 
-**Khi nào cần email tự động** (lúc đã nhiều đăng ký, mỗi ngày vài cái): Supabase có **Database Webhooks** — gửi thông báo mỗi khi có dòng mới. Lúc đó nhắn tôi, tôi dựng tiếp. Đừng làm bây giờ: thêm một thứ có thể hỏng, trong khi mở bảng ra xem mất 10 giây.
+1. **Đừng bao giờ dán `secret key` (`sb_secret_...`) vào `config.js`** hay bất kỳ file nào trong repo này. Key đó mở toàn bộ dữ liệu.
+2. **Đừng thêm policy `SELECT` cho role `anon`.** Thêm vào là toàn bộ số điện thoại học viên công khai trên mạng.
 
----
+Nếu sau này cần thêm bảng mới dùng chung trang web này: project đã bật sẵn "tự bật RLS cho bảng mới", nhưng vẫn phải tự viết policy cho đúng.
 
-## Việc cần làm bằng tay trên trang
-
-Những chỗ này tôi để khung, bạn tự sửa cho giống mình:
-
-- [ ] **Mục "Tôi là ai"** — tôi viết khung gợi ý, bạn viết lại bằng giọng của mình. Đây là phần người ta đọc kỹ nhất.
-- [ ] **Ảnh bếp thật** — hiện trang chưa có ảnh nào. Thêm 3–4 ảnh bếp, nồi xôi, thành phẩm. Ảnh thật quan trọng hơn mọi câu chữ. Cách thêm: upload ảnh lên cùng repo rồi chèn `<img src="ten-anh.jpg" alt="...">`.
-- [ ] **Chính sách hoàn tiền trong FAQ** — tôi để mặc định (trước 7 ngày hoàn 100%). Đọc lại xem có đúng ý bạn không.
-- [ ] **Số suất đợt đầu** trong `config.js` — nhớ trừ dần.
+**Sao lưu:** Supabase → Table Editor → `dang_ky` → **Export to CSV**, mỗi tháng một lần.
 
 ---
 
-## Lưu ý
+## File trong repo
 
-- `config.js` chỉ nên chứa **anon key**, không bao giờ chứa `service_role`.
-- Supabase Free đủ dùng rất lâu cho việc này. Nhưng project Free sẽ **tạm ngủ nếu không dùng 7 ngày liền** — mở dashboard một lần mỗi tuần là xong. Khi bắt đầu chạy thật thì không phải lo, vì có người truy cập.
-- Nhớ sao lưu định kỳ: Supabase → Table Editor → `dang_ky` → **Export to CSV**, mỗi tháng một lần.
+| File | Việc của nó |
+|---|---|
+| `index.html` | Toàn bộ trang web (HTML + CSS + JS trong một file) |
+| `config.js` | Key Supabase, số tài khoản, Zalo, số suất còn lại |
+| `supabase.sql` | Bản lưu câu lệnh tạo bảng — đã chạy rồi, giữ để tham chiếu |
+| `README.md` | File này |
