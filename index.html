@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Học nấu xôi để bán — Tiệm Xôi Mềm</title>
-<meta name="description" content="Lớp dạy nấu xôi xéo và topping để kinh doanh, học tại bếp sản xuất thật của Tiệm Xôi Mềm.">
+<meta name="description" content="Lớp dạy nấu xôi xéo và topping để kinh doanh, học tại bếp sản xuất thật của Tiệm Xôi Mềm. Kèm dịch vụ dựng quán, thương hiệu và vận hành.">
 <meta property="og:title" content="Học nấu xôi để bán — Tiệm Xôi Mềm">
 <meta property="og:description" content="Học tại bếp đang làm hàng mỗi ngày. Công thức, sơ chế, tạo màu, đóng gói, bảo quản và cách bán cho ra lời.">
 <meta property="og:type" content="website">
@@ -17,15 +17,14 @@
   --ink:#2a251b; --muted:#6e675a;
   --tan:#DCC6A7; --on-tan:#3a2c14; --on-tan-muted:#6b5838;
   --accent:#6b5420; --accent-soft:#f4ead3;
-  --caramel:#B5832B; --gold:#B5832B; --sun:#FFD866;
+  --caramel:#B5832B; --sun:#FFD866;
   --ok:#3d7230; --ok-bg:#e4efdd; --bad:#b4473e;
   --r:4px;
   --font:'Montserrat',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);
-  font:15px/1.6 var(--font);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--font);-webkit-font-smoothing:antialiased}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -36,149 +35,133 @@ p{margin:0 0 14px}
 .wrap{max-width:900px;margin:0 auto;padding:0 22px}
 .kicker{font-size:10px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--accent)}
 .muted{color:var(--muted)}
-.sm{font-size:13px}
-
-/* ---------- rule / section ---------- */
-section{padding:62px 0}
+section{padding:60px 0}
 .rule{border:0;border-top:1px solid var(--line);margin:0}
-.sec-h{margin-bottom:30px}
+.sec-h{margin-bottom:28px}
 .sec-h h2{font-size:28px;font-weight:800;margin:8px 0 0}
-.sec-h .sub{color:var(--muted);font-size:14px;margin-top:8px;max-width:58ch}
+.sec-h .sub{color:var(--muted);font-size:14px;margin-top:9px;max-width:60ch}
 
 /* ---------- hero ---------- */
-.hero{background:var(--tan);color:var(--on-tan);position:relative;overflow:hidden}
-.hero .wrap{padding-top:54px;padding-bottom:54px;position:relative;z-index:1}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:34px;align-items:center}
-.hero .kicker{color:var(--on-tan-muted)}
-.hero h1{font-size:44px;font-weight:800;line-height:1.1;margin:12px 0 0}
+.hero{background:var(--tan);color:var(--on-tan)}
+.hero .wrap{padding-top:52px;padding-bottom:52px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:34px;align-items:center}
+.hero h1{font-size:43px;font-weight:800;line-height:1.1;margin:14px 0 0}
 .hero p{color:var(--on-tan-muted);margin-top:16px;font-size:16px;max-width:30em}
-.hero-art{justify-self:center;width:100%;max-width:260px}
+.hero-art{justify-self:center;width:100%;max-width:250px}
 .chip{display:inline-flex;align-items:center;gap:8px;background:var(--on-tan);color:var(--tan);
   padding:7px 13px;border-radius:2px;font-size:11px;font-weight:800;letter-spacing:.6px;text-transform:uppercase}
 .chip .dot{width:6px;height:6px;border-radius:50%;background:var(--sun)}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
   border:1px solid var(--accent);background:var(--accent);color:#fff;
-  padding:14px 26px;border-radius:3px;font-weight:800;font-size:14px;text-decoration:none}
+  padding:13px 24px;border-radius:3px;font-weight:800;font-size:14px;text-decoration:none}
 .btn:hover{background:#56431a;border-color:#56431a}
 .btn-ghost{background:transparent;color:var(--on-tan);border-color:rgba(58,44,20,.35)}
 .btn-ghost:hover{background:rgba(58,44,20,.07)}
+.btn-sm{padding:10px 18px;font-size:13px}
+.btn-tan{background:var(--on-tan);border-color:var(--on-tan);color:var(--tan)}
+.btn-tan:hover{background:#271d0c;border-color:#271d0c}
 .btn[disabled]{opacity:.5;cursor:default}
 
-/* ---------- sticky nav ---------- */
-.nav{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.93);
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.94);
   backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
-.nav-in{max-width:900px;margin:0 auto;padding:0 22px;display:flex;align-items:center;
-  gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav-in{max-width:900px;margin:0 auto;padding:0 22px;display:flex;align-items:center;gap:4px;
+  overflow-x:auto;scrollbar-width:none}
 .nav-in::-webkit-scrollbar{display:none}
 .nav a{padding:13px 11px;font-size:12.5px;font-weight:700;color:var(--muted);
-  text-decoration:none;white-space:nowrap;border-bottom:2px solid transparent}
+  text-decoration:none;white-space:nowrap}
 .nav a:hover{color:var(--ink)}
 .nav a.cta{margin-left:auto;color:var(--accent)}
 
-/* ---------- stats strip ---------- */
+/* ---------- stats ---------- */
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;
   background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-.stats div{background:var(--paper);padding:20px 18px;text-align:center}
-.stats b{display:block;font-size:27px;font-weight:800;letter-spacing:-1px;
-  font-variant-numeric:tabular-nums;line-height:1.1;color:var(--accent)}
+.stats div{background:var(--paper);padding:20px 16px;text-align:center}
+.stats b{display:block;font-size:27px;font-weight:800;letter-spacing:-1px;line-height:1.1;color:var(--accent)}
 .stats span{display:block;font-size:12px;color:var(--muted);margin-top:6px;line-height:1.45}
-
-/* ---------- timeline ---------- */
-.tl{display:grid;gap:0}
-.tlrow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:26px;
-  padding:22px 0;border-top:1px solid var(--line)}
-.tlrow:first-child{border-top:0;padding-top:0}
-.tlwhen{font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;
-  color:var(--caramel);padding-top:3px}
-.tlrow b{display:block;font-size:15px;font-weight:800;margin-bottom:6px}
-.tlrow p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.6}
-
-/* ---------- lời học viên ---------- */
-.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.qslot{border:1px dashed var(--line);border-radius:var(--r);background:var(--soft);
-  padding:22px;color:var(--muted);font-size:13px;line-height:1.6}
-.qslot b{display:block;color:var(--ink);font-size:13.5px;margin-bottom:6px}
-
-/* ---------- closing cta ---------- */
-.close-cta{background:var(--accent);color:#fff;border-radius:var(--r);
-  padding:38px 34px;text-align:center}
-.close-cta h2{font-size:26px;font-weight:800;color:#fff}
-.close-cta p{color:rgba(255,255,255,.78);margin:12px auto 24px;max-width:46ch;font-size:14.5px}
-.close-cta .btn{background:var(--sun);border-color:var(--sun);color:var(--on-tan)}
-.close-cta .btn:hover{background:#ffcf4a;border-color:#ffcf4a}
-
-/* ---------- what you learn ---------- */
-.learn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;
-  background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-.learn > div{background:var(--paper);padding:22px 20px}
-.learn svg{color:var(--caramel);margin-bottom:12px}
-.learn b{display:block;font-size:14px;font-weight:800;margin-bottom:4px}
-.learn p{margin:0;font-size:13px;color:var(--muted);line-height:1.5}
 
 /* ---------- photos ---------- */
 .photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.ph{margin:0;position:relative}
+.ph{margin:0}
 .ph img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);border:1px solid var(--line)}
 .ph figcaption{font-size:12px;color:var(--muted);margin-top:8px}
 .ph.empty img{display:none}
-.ph.empty::before{content:attr(data-hint);display:flex;align-items:center;text-align:center;
-  justify-content:center;aspect-ratio:4/5;border:1px dashed var(--line);border-radius:var(--r);
+.ph.empty::before{content:attr(data-hint);display:flex;align-items:center;justify-content:center;
+  text-align:center;aspect-ratio:4/5;border:1px dashed var(--line);border-radius:var(--r);
   background:var(--soft);color:var(--muted);font-size:12px;padding:16px;line-height:1.5}
 
-/* ---------- offer ---------- */
-.offer{background:var(--tan);color:var(--on-tan);border-radius:var(--r);padding:30px 32px}
-.offer-top{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
-.offer h3{font-size:23px;font-weight:800}
-.offer .lead{color:var(--on-tan-muted);font-size:14px;margin:8px 0 0;max-width:42ch}
-.price-big{font-size:40px;font-weight:800;letter-spacing:-1.4px;line-height:1;white-space:nowrap}
-.price-was{font-size:13px;color:var(--on-tan-muted);text-decoration:line-through;display:block;margin-bottom:4px}
-.price-note{font-size:12px;color:var(--on-tan-muted);margin-top:6px;text-align:right}
-.offer ul{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:9px}
-.offer li{display:flex;gap:10px;align-items:flex-start;font-size:14px}
-.offer li svg{flex:none;margin-top:4px;color:var(--on-tan)}
-.offer-foot{margin-top:26px;padding-top:20px;border-top:1px solid rgba(58,44,20,.2);
-  display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.offer-foot .note{font-size:12px;color:var(--on-tan-muted);max-width:34ch}
+/* ---------- PACKAGE CARD ---------- */
+.pkg{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px 28px}
+.pkg + .pkg{margin-top:14px}
+.pkg-top{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;flex-wrap:wrap}
+.pkg h3{font-size:19px;font-weight:800;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.pkg .for{font-size:13.5px;color:var(--muted);margin:7px 0 0;max-width:50ch}
+.pkg .amt{text-align:right;white-space:nowrap}
+.pkg .amt b{display:block;font-size:27px;font-weight:800;letter-spacing:-1px;line-height:1.1;font-variant-numeric:tabular-nums}
+.pkg .amt .was{display:block;font-size:12.5px;color:var(--muted);text-decoration:line-through;margin-bottom:2px}
+.pkg .amt small{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;font-weight:600}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:10px;
+  font-weight:800;padding:4px 8px;border-radius:2px;letter-spacing:.6px;text-transform:uppercase}
+.lb{font-size:10px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase;color:var(--caramel);
+  margin:20px 0 10px}
+.gets{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.gets li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.55}
+.gets li svg{flex:none;margin-top:4px;color:var(--caramel)}
+.gets.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 22px}
+.meta{margin-top:20px;padding-top:15px;border-top:1px solid var(--line);
+  display:flex;gap:9px 20px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--muted)}
+.meta .sep{color:var(--line)}
+.meta .btn{margin-left:auto}
+.notin{margin-top:14px;font-size:12.5px;color:var(--muted);line-height:1.6;
+  border-left:3px solid var(--line);padding-left:13px}
+.notin b{color:var(--ink);font-weight:800}
 
-/* ---------- price table ---------- */
-.ptab{border:1px solid var(--line);border-radius:var(--r);background:var(--paper);overflow:hidden}
-.ptab-h{background:var(--soft);padding:11px 18px;font-size:10px;font-weight:800;
-  letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}
-.prow{display:flex;justify-content:space-between;gap:18px;padding:15px 18px;border-top:1px solid var(--line)}
-.prow:first-of-type{border-top:0}
-.prow b{display:block;font-size:14px;font-weight:700}
-.prow span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
-.prow .amt{white-space:nowrap;font-weight:800;font-size:15px;font-variant-numeric:tabular-nums;text-align:right}
-.prow .amt small{display:block;font-weight:500;font-size:11px;color:var(--muted);margin-top:2px}
-.tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:10px;
-  font-weight:800;padding:3px 7px;border-radius:2px;margin-left:6px;vertical-align:1px;letter-spacing:.4px}
+/* featured package */
+.pkg.feat{background:var(--tan);border-color:var(--tan);color:var(--on-tan)}
+.pkg.feat .for,.pkg.feat .amt .was,.pkg.feat .amt small,.pkg.feat .meta{color:var(--on-tan-muted)}
+.pkg.feat .gets li svg{color:var(--on-tan)}
+.pkg.feat .lb{color:var(--on-tan-muted)}
+.pkg.feat .meta{border-top-color:rgba(58,44,20,.2)}
+.pkg.feat .badge{background:var(--on-tan);color:var(--tan)}
+.pkg.feat .notin{border-left-color:rgba(58,44,20,.3);color:var(--on-tan-muted)}
+.pkg.feat .notin b{color:var(--on-tan)}
 
-/* ---------- scope note ---------- */
-.scope{border-left:3px solid var(--caramel);background:var(--soft);padding:16px 18px;
-  font-size:13.5px;border-radius:0 var(--r) var(--r) 0}
-.scope b{font-weight:800}
+/* mini timeline inside a package */
+.tl{display:grid;gap:0;margin-top:4px}
+.tlrow{display:grid;grid-template-columns:132px minmax(0,1fr);gap:20px;padding:13px 0;
+  border-top:1px solid rgba(58,44,20,.16)}
+.tlrow:first-child{border-top:0;padding-top:0}
+.tlwhen{font-size:10.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;
+  color:var(--on-tan-muted);padding-top:3px}
+.tlrow b{display:block;font-size:14px;font-weight:800;margin-bottom:4px}
+.tlrow p{margin:0;font-size:13px;line-height:1.55;color:var(--on-tan-muted)}
 
 /* ---------- fit ---------- */
 .fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.fitcard{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px 22px}
-.fitcard h3{font-size:14px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:8px}
-.fitcard ul{margin:0;padding:0;list-style:none;display:grid;gap:11px}
-.fitcard li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.5}
-.fitcard li svg{flex:none;margin-top:3px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px 24px}
+.card h3{font-size:14px;font-weight:800;margin-bottom:14px}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:11px}
+.card li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.5}
+.card li svg{flex:none;margin-top:3px}
 
 /* ---------- steps ---------- */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:s}
-.step{counter-increment:s;background:var(--paper);border:1px solid var(--line);
-  border-radius:var(--r);padding:20px 18px}
+.step{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px}
 .step::before{content:counter(s);display:grid;place-items:center;width:28px;height:28px;
   background:var(--accent);color:#fff;border-radius:2px;font-weight:800;font-size:13px;margin-bottom:12px}
 .step b{display:block;font-size:13.5px;font-weight:800;margin-bottom:4px}
 .step p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.5}
 
+/* ---------- quotes ---------- */
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.qslot{border:1px dashed var(--line);border-radius:var(--r);background:var(--soft);
+  padding:22px;color:var(--muted);font-size:13px;line-height:1.6}
+.qslot b{display:block;color:var(--ink);font-size:13.5px;margin-bottom:6px}
+
 /* ---------- form ---------- */
-.formcard{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px 28px}
+.formcard{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
 form{display:grid;gap:17px}
 .f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
 .field{display:grid;gap:6px;min-width:0}
@@ -197,51 +180,50 @@ textarea{min-height:82px;resize:vertical}
 .msg.show{display:block}
 .msg-ok{background:var(--ok-bg);color:var(--ok);border:1px solid #c6ddb9}
 .msg-err{background:#fbe9e5;color:var(--bad);border:1px solid #f0cdc4}
-
 .bank{background:var(--soft);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin-top:18px}
 .bank dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 22px;font-size:14px}
 .bank dt{color:var(--muted);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;padding-top:2px}
 .bank dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums}
 
-/* ---------- faq ---------- */
-details{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
-  padding:15px 18px;margin-bottom:9px}
+/* ---------- faq / footer ---------- */
+details{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:15px 18px;margin-bottom:9px}
 summary{cursor:pointer;font-weight:700;font-size:14px;list-style:none;display:flex;
   justify-content:space-between;gap:14px;align-items:center}
 summary::-webkit-details-marker{display:none}
 summary::after{content:'+';color:var(--caramel);font-weight:800;font-size:18px;flex:none}
 details[open] summary::after{content:'–'}
 details p{margin:11px 0 0;font-size:13.5px;color:var(--muted);line-height:1.6}
-
+.close-cta{background:var(--accent);color:#fff;border-radius:var(--r);padding:38px 34px;text-align:center}
+.close-cta h2{font-size:26px;font-weight:800;color:#fff}
+.close-cta p{color:rgba(255,255,255,.78);margin:12px auto 24px;max-width:46ch;font-size:14.5px}
+.close-cta .btn{background:var(--sun);border-color:var(--sun);color:var(--on-tan)}
+.close-cta .btn:hover{background:#ffcf4a;border-color:#ffcf4a}
 footer{background:var(--on-tan);color:var(--tan);padding:34px 0}
 footer b{color:#fff;font-size:16px}
 footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
 
 @media (max-width:820px){
   .hero-grid{grid-template-columns:1fr}
-  .hero-art{max-width:190px;order:-1;justify-self:start}
-  .learn,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media (max-width:820px){
+  .hero-art{max-width:180px;order:-1;justify-self:start}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:620px){
   body{font-size:14.5px}
-  section{padding:44px 0}
-  .hero h1{font-size:30px}
+  section{padding:42px 0}
+  .hero h1{font-size:29px}
   .sec-h h2{font-size:23px}
-  .learn,.steps,.fit,.photos,.f2,.quotes{grid-template-columns:1fr}
-  .tlrow{grid-template-columns:1fr;gap:8px}
-  .close-cta{padding:30px 22px}
-  .close-cta h2{font-size:22px}
-  .offer{padding:24px 20px}
-  .price-big{font-size:34px}
-  .price-note{text-align:left}
+  .steps,.fit,.photos,.f2,.quotes,.gets.two{grid-template-columns:1fr}
+  .pkg{padding:22px 19px}
+  .pkg .amt{text-align:left}
+  .pkg .amt b{font-size:24px}
+  .tlrow{grid-template-columns:1fr;gap:6px}
+  .meta .btn{margin-left:0;width:100%}
   .formcard{padding:22px 18px}
   .bank dl{grid-template-columns:1fr;gap:2px 0}
   .bank dt{margin-top:10px}
-  .prow{flex-direction:column;gap:6px}
-  .prow .amt{text-align:left}
+  .close-cta{padding:30px 22px}
+  .close-cta h2{font-size:22px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -253,12 +235,12 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <span class="chip" id="chip"><span class="dot"></span><span id="chip-text">Đang mở nhận học</span></span>
+        <span class="chip"><span class="dot"></span><span id="chip-text">Đang mở nhận học</span></span>
         <h1>Học nấu xôi để bán, ngay trong bếp đang làm hàng mỗi ngày.</h1>
         <p>Không phải lớp nấu ăn tại gia. Bạn học công thức, cách sơ chế, tạo màu, đóng gói, bảo quản — và cách bán xôi cho ra lời.</p>
         <div class="hero-cta">
-          <a class="btn" href="#dang-ky">Giữ suất học</a>
-          <a class="btn btn-ghost" href="#bang-gia">Xem bảng giá</a>
+          <a class="btn" href="#day-hoc">Xem các lớp</a>
+          <a class="btn btn-ghost" href="#tu-van">Tôi đã có quán rồi</a>
         </div>
       </div>
       <svg class="hero-art" viewBox="0 0 200 200" role="img" aria-label="Minh hoạ tô xôi nóng">
@@ -278,13 +260,10 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
   </div>
 </header>
 
-<!-- ===================== THANH MỤC ===================== -->
 <nav class="nav" aria-label="Mục trên trang">
   <div class="nav-in">
-    <a href="#hoc-gi">Học gì</a>
-    <a href="#lich-trinh">Lịch trình</a>
-    <a href="#suat-dau">Suất đợt đầu</a>
-    <a href="#bang-gia">Bảng giá</a>
+    <a href="#day-hoc">Lớp học</a>
+    <a href="#tu-van">Tư vấn</a>
     <a href="#nguoi-day">Người dạy</a>
     <a href="#hoi-dap">Hỏi đáp</a>
     <a href="#dang-ky" class="cta">Giữ suất →</a>
@@ -303,62 +282,19 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
   </div>
 </section>
 
-<!-- ===================== HỌC GÌ ===================== -->
-<section id="hoc-gi">
-  <div class="wrap">
-    <div class="sec-h">
-      <p class="kicker">Trong lớp</p>
-      <h2>Sáu thứ bạn mang về được</h2>
-      <p class="sub">Không phải một tờ công thức. Là đủ thứ để mở bán.</p>
-    </div>
-    <div class="learn">
-      <div>
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16M6 11c0 5 2.7 8 6 8s6-3 6-8"/><path d="M9 7c0-2 1.3-3 3-3s3 1 3 3"/></svg>
-        <b>Sơ chế &amp; nấu</b>
-        <p>Chọn gạo, ngâm, đồ xôi cho dẻo đều, không bị khô hay nhão.</p>
-      </div>
-      <div>
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16"/><circle cx="15" cy="10" r="1.2"/></svg>
-        <b>Tạo màu</b>
-        <p>Màu lên đẹp và ổn định từ nguyên liệu tự nhiên, không lệch mẻ.</p>
-      </div>
-      <div>
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5 12 4l9 4.5v7L12 20l-9-4.5z"/><path d="M3 8.5 12 13l9-4.5M12 13v7"/></svg>
-        <b>Đóng gói</b>
-        <p>Gói sao cho đi app 30 phút vẫn ngon, không hấp hơi, không đổ.</p>
-      </div>
-      <div>
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 7.5V12l3 2"/></svg>
-        <b>Bảo quản</b>
-        <p>Giữ được bao lâu, hâm lại thế nào, nấu trước bao nhiêu là vừa.</p>
-      </div>
-      <div>
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 13.5 13 21a2 2 0 0 1-2.8 0l-7-7A2 2 0 0 1 2.6 12l.4-7 7-.4a2 2 0 0 1 1.5.6l7 7a2 2 0 0 1 0 2.8z"/><circle cx="8" cy="8" r="1.3"/></svg>
-        <b>Giá vốn &amp; giá bán</b>
-        <p>Một phần xôi tốn bao nhiêu, bán bao nhiêu thì thật sự có lời.</p>
-      </div>
-      <div>
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9M10 19V4M16 19v-7M22 19H2"/></svg>
-        <b>Cách bán</b>
-        <p>Bán tại chỗ, mang về hay lên app — chọn kiểu nào hợp với vốn của bạn.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== ẢNH BẾP ===================== -->
-<section style="padding-top:0">
+<!-- ===================== ẢNH ===================== -->
+<section style="padding-bottom:0">
   <div class="wrap">
     <div class="photos">
-      <figure class="ph" data-hint="Ảnh 1 — bếp đang nấu, nồi xôi lớn. Đặt tên file: anh/bep-1.jpg">
+      <figure class="ph" data-hint="Ảnh 1 — bếp đang nấu, nồi xôi lớn. Tên file: anh/bep-1.jpg">
         <img src="anh/bep-1.jpg" alt="Bếp tổng Tiệm Xôi Mềm đang nấu xôi" loading="lazy">
         <figcaption>Bếp tổng — nơi lớp học diễn ra.</figcaption>
       </figure>
-      <figure class="ph" data-hint="Ảnh 2 — cận phần xôi thành phẩm. Đặt tên file: anh/bep-2.jpg">
+      <figure class="ph" data-hint="Ảnh 2 — cận phần xôi thành phẩm. Tên file: anh/bep-2.jpg">
         <img src="anh/bep-2.jpg" alt="Phần xôi thành phẩm" loading="lazy">
         <figcaption>Thành phẩm — thứ bạn sẽ làm được.</figcaption>
       </figure>
-      <figure class="ph" data-hint="Ảnh 3 — tay đang gói xôi, hoặc topping. Đặt tên file: anh/bep-3.jpg">
+      <figure class="ph" data-hint="Ảnh 3 — tay đang gói xôi hoặc topping. Tên file: anh/bep-3.jpg">
         <img src="anh/bep-3.jpg" alt="Đóng gói phần xôi" loading="lazy">
         <figcaption>Đóng gói — phần nhiều người làm sai nhất.</figcaption>
       </figure>
@@ -366,142 +302,238 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
   </div>
 </section>
 
-<hr class="rule">
-
-<!-- ===================== LỊCH TRÌNH ===================== -->
-<section id="lich-trinh">
+<!-- ===================== MẢNG 1 — DẠY HỌC ===================== -->
+<section id="day-hoc">
   <div class="wrap">
     <div class="sec-h">
-      <p class="kicker">Một ngày và sáng hôm sau</p>
-      <h2>Lịch trình buổi học</h2>
-      <p class="sub">Làm thật từ đầu đến cuối, không ngồi nghe lý thuyết. Mẻ xôi bạn nấu ra là mẻ bạn mang về.</p>
-    </div>
-    <div class="tl">
-      <div class="tlrow">
-        <div class="tlwhen">Ngày 1 · Sáng</div>
-        <div>
-          <b>Gạo, nước, lửa</b>
-          <p>Chọn gạo và nhận biết gạo tốt. Tỉ lệ ngâm, thời gian ngâm. Đồ mẻ xôi đầu tiên — bạn tự làm, tôi đứng cạnh. Hiểu vì sao mẻ hỏng thì hỏng ở đâu.</p>
-        </div>
-      </div>
-      <div class="tlrow">
-        <div class="tlwhen">Ngày 1 · Chiều</div>
-        <div>
-          <b>Màu và bốn topping</b>
-          <p>Tạo màu từ nguyên liệu tự nhiên sao cho các mẻ giống nhau. Làm thịt kho, thịt nướng, ba rọi, xá xíu — mỗi món một lượt, có định lượng viết ra giấy.</p>
-        </div>
-      </div>
-      <div class="tlrow">
-        <div class="tlwhen">Sáng hôm sau</div>
-        <div>
-          <b>Đóng gói, bảo quản, và tiền</b>
-          <p>Gói sao cho đi app vẫn ngon. Giữ được bao lâu, hâm lại thế nào. Rồi ngồi tính: một phần xôi của bạn tốn bao nhiêu, bán bao nhiêu thì có lời, và mô hình nào hợp với số vốn bạn đang có.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<hr class="rule">
-
-<!-- ===================== ĐỀ NGHỊ CHÍNH ===================== -->
-<section id="suat-dau">
-  <div class="wrap">
-    <div class="sec-h">
-      <p class="kicker">Đang mở</p>
-      <h2>Suất học riêng — đợt đầu</h2>
-      <p class="sub">Tôi đang mở những suất một kèm một đầu tiên. Học một mình với tôi và bếp, dạy đúng theo mô hình bạn định mở.</p>
+      <p class="kicker">Mảng 1</p>
+      <h2>Lớp học</h2>
+      <p class="sub">Dành cho người muốn tự làm được — tự nấu, tự bán. Học tại bếp tổng, làm thật từ đầu đến cuối. Lớp nhóm mở khi đủ 5 người, tối đa 10. Tôi không nhận hai học viên định mở cùng một quận trong cùng một lớp.</p>
     </div>
 
-    <div class="offer">
-      <div class="offer-top">
+    <!-- GÓI 1 -->
+    <article class="pkg">
+      <div class="pkg-top">
         <div>
-          <h3>Học kèm 1:1 · xôi xéo + 4 topping</h3>
-          <p class="lead">Một ngày và sáng hôm sau, tại bếp. Chỉ có bạn, tôi và người bếp.</p>
+          <h3>Lớp xôi xéo</h3>
+          <p class="for">Dành cho người muốn làm chủ món xôi nền trước khi tính chuyện bán.</p>
         </div>
-        <div>
-          <span class="price-was">15.000.000đ</span>
-          <div class="price-big">12.000.000đ</div>
-          <div class="price-note">còn <b id="so-suat">3</b> suất</div>
-        </div>
+        <div class="amt"><b>5.000.000đ</b></div>
       </div>
-
-      <ul>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Xôi xéo trọn quy trình: sơ chế, nấu, tạo màu, đóng gói, bảo quản</span></li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Bốn topping: thịt kho, thịt nướng, ba rọi, xá xíu</span></li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Bảng giá vốn tính theo đúng mô hình bạn định mở</span></li>
-        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><b>Tặng kèm</b> một buổi gỡ rối 90 phút sau khi bạn mở bán (3.000.000đ)</span></li>
+      <p class="lb">Học gì</p>
+      <ul class="gets two">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Chọn gạo, nhận biết gạo tốt, tỉ lệ và thời gian ngâm</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Đồ xôi dẻo đều, không khô không nhão</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Tạo màu tự nhiên, các mẻ giống nhau</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Đóng gói đi app 30 phút vẫn ngon, không hấp hơi</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Bảo quản, hâm lại, nấu trước bao nhiêu là vừa</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Giá vốn một phần xôi và giá bán có lời</span></li>
       </ul>
-
-      <div class="offer-foot">
-        <a class="btn" href="#dang-ky">Giữ suất</a>
-        <p class="note" style="margin:0">Giá đợt đầu đổi lại việc cho tôi ghi hình quá trình học làm tư liệu, và bạn kể lại kết quả sau 30 ngày.</p>
+      <div class="meta">
+        <span>1 ngày</span><span class="sep">·</span>
+        <span>Nhóm 5–10 người</span><span class="sep">·</span>
+        <span>Tại bếp tổng</span>
+        <a class="btn btn-sm" href="#dang-ky">Đăng ký lớp này</a>
       </div>
-    </div>
+    </article>
+
+    <!-- GÓI 2 -->
+    <article class="pkg">
+      <div class="pkg-top">
+        <div>
+          <h3>Lớp topping</h3>
+          <p class="for">Dành cho người đã nấu được xôi, cần thêm món ăn kèm để nâng giá bán.</p>
+        </div>
+        <div class="amt"><b>1.500.000đ</b><small>mỗi món · học hết 4 món = 6.000.000đ</small></div>
+      </div>
+      <p class="lb">Học gì</p>
+      <ul class="gets two">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Thịt kho</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Thịt nướng</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Ba rọi</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Xá xíu</span></li>
+      </ul>
+      <p class="for" style="margin-top:12px">Mỗi món có định lượng viết ra giấy, làm được số lượng lớn chứ không phải khẩu phần gia đình.</p>
+      <div class="meta">
+        <span>1 buổi cho cả 4 món</span><span class="sep">·</span>
+        <span>Nhóm 5–10 người</span>
+        <a class="btn btn-sm" href="#dang-ky">Đăng ký lớp này</a>
+      </div>
+    </article>
+
+    <!-- GÓI 3 -->
+    <article class="pkg">
+      <div class="pkg-top">
+        <div>
+          <h3>Combo xôi xéo + 4 topping <span class="badge">Nên chọn</span></h3>
+          <p class="for">Dành cho người chuẩn bị mở bán, muốn có đủ thực đơn ngay từ ngày đầu.</p>
+        </div>
+        <div class="amt"><span class="was">11.000.000đ</span><b>8.000.000đ</b><small>tiết kiệm 3.000.000đ</small></div>
+      </div>
+      <p class="lb">Gồm trọn Lớp xôi xéo và Lớp topping, học liền mạch</p>
+      <div class="tl" style="margin-top:8px">
+        <div class="tlrow" style="border-top-color:var(--line)">
+          <div class="tlwhen" style="color:var(--caramel)">Ngày 1 · Sáng</div>
+          <div><b>Gạo, nước, lửa</b><p style="color:var(--muted)">Chọn gạo, tỉ lệ ngâm, đồ mẻ xôi đầu tiên. Bạn tự làm, tôi đứng cạnh. Hiểu mẻ hỏng thì hỏng ở đâu.</p></div>
+        </div>
+        <div class="tlrow" style="border-top-color:var(--line)">
+          <div class="tlwhen" style="color:var(--caramel)">Ngày 1 · Chiều</div>
+          <div><b>Màu và bốn topping</b><p style="color:var(--muted)">Tạo màu ổn định giữa các mẻ. Làm thịt kho, thịt nướng, ba rọi, xá xíu — mỗi món một lượt, có định lượng.</p></div>
+        </div>
+        <div class="tlrow" style="border-top-color:var(--line)">
+          <div class="tlwhen" style="color:var(--caramel)">Sáng hôm sau</div>
+          <div><b>Đóng gói, bảo quản, và tiền</b><p style="color:var(--muted)">Gói sao cho đi app vẫn ngon, giữ được bao lâu. Rồi ngồi tính giá vốn và chọn mô hình hợp với số vốn bạn có.</p></div>
+        </div>
+      </div>
+      <div class="meta">
+        <span>1 ngày + sáng hôm sau</span><span class="sep">·</span>
+        <span>Nhóm 5–10 người</span>
+        <a class="btn btn-sm" href="#dang-ky">Đăng ký combo</a>
+      </div>
+    </article>
+
+    <!-- GÓI 4 — FEATURED -->
+    <article class="pkg feat" id="suat-dau">
+      <div class="pkg-top">
+        <div>
+          <h3>Học kèm 1:1 <span class="badge" id="badge-suat">Đang mở đợt đầu</span></h3>
+          <p class="for">Dành cho người muốn được dạy riêng theo đúng mô hình mình định mở. Chỉ có bạn, tôi và người bếp.</p>
+        </div>
+        <div class="amt"><span class="was">15.000.000đ</span><b>12.000.000đ</b><small>còn <span id="so-suat">3</span> suất đợt đầu</small></div>
+      </div>
+      <p class="lb">Gồm gì</p>
+      <ul class="gets">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Toàn bộ nội dung Combo xôi xéo + 4 topping, dạy riêng một kèm một</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Điều chỉnh công thức và quy trình theo đúng mô hình bạn định mở</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Bảng giá vốn tính riêng cho mặt bằng và giá nguyên liệu của bạn</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><b>Tặng kèm</b> một buổi gỡ rối 90 phút sau khi bạn mở bán (trị giá 3.000.000đ)</span></li>
+      </ul>
+      <p class="notin"><b>Vì sao giá đợt đầu rẻ hơn.</b> Đổi lại, bạn cho tôi ghi hình quá trình học để làm tư liệu, và kể lại kết quả sau 30 ngày. Nếu không thoải mái với việc ghi hình, bạn chọn suất 15.000.000đ.</p>
+      <div class="meta">
+        <span>1 ngày + sáng hôm sau</span><span class="sep">·</span>
+        <span>Một mình bạn</span>
+        <a class="btn btn-tan btn-sm" href="#dang-ky">Giữ suất</a>
+      </div>
+    </article>
   </div>
 </section>
 
 <hr class="rule">
 
-<!-- ===================== BẢNG GIÁ ===================== -->
-<section id="bang-gia">
+<!-- ===================== MẢNG 2 — TƯ VẤN ===================== -->
+<section id="tu-van">
   <div class="wrap">
     <div class="sec-h">
-      <p class="kicker">Đầy đủ</p>
-      <h2>Bảng giá</h2>
-      <p class="sub">Lớp nhóm mở khi đủ 5 người, tối đa 10. Tôi không nhận hai học viên định mở cùng một quận trong cùng một lớp.</p>
+      <p class="kicker">Mảng 2</p>
+      <h2>Tư vấn &amp; làm cùng</h2>
+      <p class="sub">Dành cho người đã có quán, hoặc muốn mở cho đúng ngay từ đầu. Tôi làm phần tạo cầu — sản phẩm, thương hiệu, nội dung, vận hành. Tôi không nhận phần tài chính và dòng tiền.</p>
     </div>
 
-    <div class="ptab" style="margin-bottom:16px">
-      <div class="ptab-h">Dạy học</div>
-      <div class="prow">
-        <div><b>Lớp xôi xéo</b><span>Nhóm 5–10 người. Trọn quy trình xôi nền.</span></div>
-        <div class="amt">5.000.000đ</div>
+    <article class="pkg">
+      <div class="pkg-top">
+        <div>
+          <h3>Buổi gỡ rối 90 phút</h3>
+          <p class="for">Dành cho chủ quán đang vận hành — có khách mà không có lời, hoặc khách không tăng.</p>
+        </div>
+        <div class="amt"><b>3.000.000đ</b></div>
       </div>
-      <div class="prow">
-        <div><b>Lớp topping</b><span>Thịt kho · thịt nướng · ba rọi · xá xíu. Học hết 4 món trong một buổi.</span></div>
-        <div class="amt">1.500.000đ<small>mỗi món · 4 món = 6.000.000đ</small></div>
+      <p class="lb">Bạn nhận được</p>
+      <ul class="gets">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Bản chẩn đoán viết ra: 3 chỗ đang nghẽn, xếp theo thứ tự nên sửa</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Đánh giá hình ảnh, menu và kênh bán hiện tại của bạn</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Việc nên làm đầu tiên, nói rõ vì sao là việc đó</span></li>
+      </ul>
+      <p class="notin"><b>Buổi này chỉ ra vấn đề, không sửa hộ.</b> Phần làm cùng để sửa nằm ở gói Đi cùng hàng tháng. Tôi cũng không tư vấn dòng tiền, tài chính hay giá vốn nguyên liệu.</p>
+      <div class="meta">
+        <span>Gửi số liệu trước</span><span class="sep">·</span>
+        <span>90 phút online</span><span class="sep">·</span>
+        <span>Bản khuyến nghị trong 3 ngày</span>
+        <a class="btn btn-sm" href="#dang-ky">Đặt buổi</a>
       </div>
-      <div class="prow">
-        <div><b>Combo xôi xéo + 4 topping<span class="tag">Nên chọn</span></b><span>Một ngày và sáng hôm sau. Mua lẻ từng phần là 11.000.000đ.</span></div>
-        <div class="amt">8.000.000đ<small>tiết kiệm 3.000.000đ</small></div>
-      </div>
-      <div class="prow">
-        <div><b>Học kèm 1:1</b><span>Một mình bạn. Đợt đầu còn 3 suất giá 12.000.000đ.</span></div>
-        <div class="amt">15.000.000đ</div>
-      </div>
-    </div>
+    </article>
 
-    <div class="ptab">
-      <div class="ptab-h">Tư vấn &amp; làm cùng</div>
-      <div class="prow">
-        <div><b>Buổi gỡ rối 90 phút</b><span>Bạn gửi trước số liệu. Tôi chỉ ra 3 chỗ đang nghẽn và gửi bản khuyến nghị trong 3 ngày.</span></div>
-        <div class="amt">3.000.000đ</div>
+    <article class="pkg">
+      <div class="pkg-top">
+        <div>
+          <h3>Dựng quán xôi</h3>
+          <p class="for">Dành cho người sắp mở, muốn quán chạy đúng quy trình ngay từ ngày đầu.</p>
+        </div>
+        <div class="amt"><b>15.000.000đ</b><small>mỗi dự án</small></div>
       </div>
-      <div class="prow">
-        <div><b>Dựng quán xôi</b><span>SOP vận hành + thiết kế 3D quầy.</span></div>
-        <div class="amt">15.000.000đ<small>mỗi dự án</small></div>
+      <p class="lb">Bàn giao</p>
+      <ul class="gets two">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>SOP vận hành viết riêng cho quán bạn</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Thiết kế 3D quầy</span></li>
+      </ul>
+      <p class="notin"><b>Không bao gồm thi công.</b> Tôi giao bản vẽ, bạn tìm thợ. Tôi không có mặt tại công trường.</p>
+      <div class="meta">
+        <a class="btn btn-sm" href="#dang-ky" style="margin-left:0">Hỏi về gói này</a>
       </div>
-      <div class="prow">
-        <div><b>Dựng thương hiệu &amp; nội dung</b><span>Định vị, hình ảnh, khung nội dung, hệ thống đọc số liệu bán hàng.</span></div>
-        <div class="amt">15.000.000đ<small>mỗi dự án</small></div>
-      </div>
-      <div class="prow">
-        <div><b>Gói A→Z<span class="tag">Trọn gói</span></b><span>Học 1:1 + dựng quán + thương hiệu &amp; nội dung, trong 8 tuần. Mua lẻ là 45.000.000đ.</span></div>
-        <div class="amt">40.000.000đ<small>mỗi dự án</small></div>
-      </div>
-      <div class="prow">
-        <div><b>Đi cùng hàng tháng</b><span>Giữ chất lượng vận hành và marketing. 4 buổi online, hoặc 2 buổi gặp nếu gần khu vực.</span></div>
-        <div class="amt">10.000.000đ<small>mỗi tháng</small></div>
-      </div>
-    </div>
+    </article>
 
-    <div class="scope" style="margin-top:22px">
-      <b>Gói A→Z gồm gì và không gồm gì.</b> Tôi giao SOP, công thức, quầy, thương hiệu và hệ thống nội dung.
-      Tôi không thi công, không tuyển và quản nhân sự, không nhập nguyên liệu hộ, không góp vốn,
-      và <b>không giao doanh thu</b> — doanh thu phụ thuộc vận hành hàng ngày và dòng tiền của bạn.
-      Tôi nhận một dự án cùng lúc, và chỉ nhận khi bạn đã có mặt bằng và vốn vận hành cho 3 tháng đầu.
-    </div>
+    <article class="pkg">
+      <div class="pkg-top">
+        <div>
+          <h3>Dựng thương hiệu &amp; nội dung</h3>
+          <p class="for">Dành cho quán đã có sản phẩm tốt nhưng chưa ai biết, hoặc hình ảnh chưa ra tiền.</p>
+        </div>
+        <div class="amt"><b>15.000.000đ</b><small>mỗi dự án</small></div>
+      </div>
+      <p class="lb">Bàn giao</p>
+      <ul class="gets two">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Định vị thương hiệu</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Hướng dẫn hình ảnh</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Khung nội dung 8 tuần</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Hệ thống đọc số liệu bán hàng</span></li>
+      </ul>
+      <p class="notin"><b>Tôi không sản xuất.</b> Không chụp, không quay, không dựng, không chạy quảng cáo hộ. Người của bạn làm, tôi hướng dẫn và duyệt.</p>
+      <div class="meta">
+        <a class="btn btn-sm" href="#dang-ky" style="margin-left:0">Hỏi về gói này</a>
+      </div>
+    </article>
+
+    <article class="pkg">
+      <div class="pkg-top">
+        <div>
+          <h3>Gói A→Z <span class="badge">Trọn gói</span></h3>
+          <p class="for">Dành cho người muốn mở một quán xôi và cần làm cùng từ đầu đến khi bán được.</p>
+        </div>
+        <div class="amt"><span class="was">45.000.000đ</span><b>40.000.000đ</b><small>trong 8 tuần</small></div>
+      </div>
+      <p class="lb">Gồm trọn ba gói</p>
+      <ul class="gets">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Học kèm 1:1 — xôi xéo và 4 topping, dạy riêng theo mô hình của bạn</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Dựng quán xôi — SOP vận hành và thiết kế 3D quầy</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Dựng thương hiệu &amp; nội dung — định vị, hình ảnh, khung nội dung, hệ thống số liệu</span></li>
+      </ul>
+      <p class="notin"><b>Không bao gồm:</b> thi công · tuyển và quản nhân sự · nhập nguyên liệu hộ · góp vốn · và <b>không giao doanh thu</b> — doanh thu phụ thuộc vận hành hàng ngày và dòng tiền của bạn.<br>
+      <b>Điều kiện nhận:</b> tôi nhận một dự án cùng lúc, và chỉ nhận khi bạn đã có mặt bằng và vốn vận hành cho 3 tháng đầu.</p>
+      <div class="meta">
+        <span>8 tuần</span><span class="sep">·</span>
+        <span>Một dự án cùng lúc</span>
+        <a class="btn btn-sm" href="#dang-ky">Hỏi về gói này</a>
+      </div>
+    </article>
+
+    <article class="pkg">
+      <div class="pkg-top">
+        <div>
+          <h3>Đi cùng hàng tháng</h3>
+          <p class="for">Dành cho người đã qua buổi gỡ rối hoặc đã xong dự án, muốn giữ nhịp thay vì tự xoay.</p>
+        </div>
+        <div class="amt"><b>10.000.000đ</b><small>mỗi tháng</small></div>
+      </div>
+      <p class="lb">Mỗi tháng</p>
+      <ul class="gets">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>4 buổi online, hoặc 2 buổi gặp trực tiếp nếu gần khu vực</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Giữ chất lượng vận hành và nhịp marketing</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Nhận xét qua tin nhắn, tôi trả lời gộp hai lần mỗi tuần</span></li>
+      </ul>
+      <p class="notin"><b>Tính theo tháng.</b> Gia hạn hay dừng tuỳ bạn, không ràng buộc hợp đồng dài hạn.</p>
+      <div class="meta">
+        <a class="btn btn-sm" href="#dang-ky" style="margin-left:0">Hỏi về gói này</a>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -515,7 +547,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       <h2>Lớp này hợp với ai</h2>
     </div>
     <div class="fit">
-      <div class="fitcard">
+      <div class="card">
         <h3 style="color:var(--ok)">Nên học</h3>
         <ul>
           <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7230" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Bạn đang chuẩn bị mở quán xôi, hoặc bán xôi online</span></li>
@@ -523,7 +555,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
           <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7230" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Bạn muốn một sản phẩm bán được, không chỉ một công thức ngon</span></li>
         </ul>
       </div>
-      <div class="fitcard">
+      <div class="card">
         <h3 style="color:var(--caramel)">Chưa nên học</h3>
         <ul>
           <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#B5832B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span>Bạn học để nấu cho gia đình ăn — lớp này thiết kế để bán, sẽ hơi quá</span></li>
@@ -544,8 +576,8 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       <p class="kicker">Người dạy</p>
       <h2>Tôi là ai, và vì sao tôi dạy</h2>
     </div>
-    <div class="fitcard">
-      <p class="muted sm" style="margin-bottom:14px"><em>— Phần này bạn tự viết lại bằng giọng của mình. Dưới đây chỉ là khung gợi ý.</em></p>
+    <div class="card">
+      <p class="muted" style="font-size:13px;margin-bottom:14px"><em>— Phần này bạn tự viết lại bằng giọng của mình. Dưới đây chỉ là khung gợi ý.</em></p>
       <p>Tôi làm Art Director 10 năm trong ngành sản xuất hình ảnh, rồi tự xây Tiệm Xôi Mềm từ con số 0 — một bếp tổng và các điểm bán, bán tại quán, mang về và trên app giao đồ ăn.</p>
       <p>Tôi dạy phần tôi làm được thật: <b>làm ra sản phẩm và kéo được khách</b>. Tôi cũng nói thẳng phần tôi làm sai — tôi từng mở điểm bán khi dòng tiền chưa đủ, và đã phải đóng nó lại. Bạn sẽ nghe cả hai chuyện đó trong lớp.</p>
       <p style="margin:0"><b>Tôi không dạy quản trị tài chính và dòng tiền.</b> Phần đó tôi đã trả học phí bằng tiền thật và vẫn đang học — nên tôi không nhận dạy.</p>
@@ -563,9 +595,9 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       <h2>Đăng ký thế nào</h2>
     </div>
     <div class="steps">
-      <div class="step"><b>Điền thông tin</b><p>Tên, số Zalo, chọn lớp, và hai câu ngắn để tôi dạy đúng việc bạn cần.</p></div>
+      <div class="step"><b>Điền thông tin</b><p>Tên, số Zalo, chọn gói, và hai câu ngắn để tôi chuẩn bị đúng việc bạn cần.</p></div>
       <div class="step"><b>Chuyển khoản</b><p>Thông tin ở ngay dưới form. Suất được giữ khi đã chuyển khoản.</p></div>
-      <div class="step"><b>Tôi kết bạn Zalo</b><p>Trong 24 giờ, để chốt ngày học và gửi những thứ cần mang theo.</p></div>
+      <div class="step"><b>Tôi kết bạn Zalo</b><p>Trong 24 giờ, để chốt ngày và gửi những thứ cần chuẩn bị.</p></div>
       <div class="step"><b>Nhắc trước 2 ngày</b><p>Rồi gặp nhau ở bếp.</p></div>
     </div>
   </div>
@@ -595,14 +627,14 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
 
         <div class="f2">
           <div class="field">
-            <label for="goi">Bạn muốn học / làm gì <span class="req">*</span></label>
+            <label for="goi">Bạn quan tâm gói nào <span class="req">*</span></label>
             <select id="goi">
               <option value="">— Chọn —</option>
-              <optgroup label="Dạy học">
-                <option>Suất 1:1 đợt đầu — 12.000.000đ</option>
+              <optgroup label="Lớp học">
+                <option>Học kèm 1:1 — suất đợt đầu 12.000.000đ</option>
                 <option>Combo xôi xéo + 4 topping — 8.000.000đ</option>
                 <option>Lớp xôi xéo — 5.000.000đ</option>
-                <option>Lớp topping (4 món) — 6.000.000đ</option>
+                <option>Lớp topping, 4 món — 6.000.000đ</option>
                 <option>Lớp topping lẻ — 1.500.000đ/món</option>
                 <option>Học kèm 1:1 — 15.000.000đ</option>
               </optgroup>
@@ -617,7 +649,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
             </select>
           </div>
           <div class="field">
-            <label for="ngay_mong_muon">Muốn học khoảng nào <span class="hint">(không bắt buộc)</span></label>
+            <label for="ngay_mong_muon">Muốn bắt đầu khoảng nào <span class="hint">(không bắt buộc)</span></label>
             <input id="ngay_mong_muon" type="text" maxlength="100" placeholder="VD: cuối tháng 12">
           </div>
         </div>
@@ -651,7 +683,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
 
         <label class="cbx" for="dong_y_ghi_hinh">
           <input id="dong_y_ghi_hinh" type="checkbox">
-          <span>Tôi đồng ý cho ghi hình quá trình học để làm tư liệu. <span class="muted">Chỉ bắt buộc với suất đợt đầu giá 12.000.000đ.</span></span>
+          <span>Tôi đồng ý cho ghi hình quá trình học để làm tư liệu. <span class="muted">Chỉ bắt buộc với suất 1:1 đợt đầu giá 12.000.000đ.</span></span>
         </label>
 
         <div class="msg msg-err" id="msg-err" role="alert"></div>
@@ -670,7 +702,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
           <dt>Chủ tài khoản</dt><dd id="bank-ctk">—</dd>
           <dt>Nội dung</dt><dd id="bank-nd">—</dd>
         </dl>
-        <p class="hint" style="margin:16px 0 0;text-transform:none;letter-spacing:0">Suất được giữ khi đã chuyển khoản. Sau khi chuyển, bạn không cần làm gì thêm — tôi sẽ kết bạn Zalo với bạn trong 24 giờ.</p>
+        <p class="hint" style="margin:16px 0 0">Suất được giữ khi đã chuyển khoản. Sau khi chuyển, bạn không cần làm gì thêm — tôi sẽ kết bạn Zalo với bạn trong 24 giờ.</p>
       </div>
     </div>
   </div>
@@ -679,7 +711,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
 <hr class="rule">
 
 <!-- ===================== LỜI HỌC VIÊN ===================== -->
-<section id="loi-hoc-vien">
+<section>
   <div class="wrap">
     <div class="sec-h">
       <p class="kicker">Học viên nói gì</p>
@@ -687,8 +719,8 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       <p class="sub">Đây là những suất đầu tiên, nên chưa ai học xong để kể lại. Khi có học viên mở bán được, tôi sẽ đặt lời của họ ở đây, kèm ảnh quán thật.</p>
     </div>
     <div class="quotes">
-      <div class="qslot"><b>Chỗ dành cho lời học viên thứ nhất</b>Sau mỗi suất, quay một đoạn phản hồi ngắn ngay cuối buổi và hỏi lại kết quả sau 30 ngày. Thay khối này bằng lời của họ.</div>
-      <div class="qslot"><b>Chỗ dành cho lời học viên thứ hai</b>Một người đã mở bán được đáng giá hơn mười lời khen. Ảnh quầy của họ đặt ở đây.</div>
+      <div class="qslot"><b>Chỗ cho lời học viên thứ nhất</b>Sau mỗi suất, quay một đoạn phản hồi ngắn ngay cuối buổi, rồi hỏi lại kết quả sau 30 ngày. Thay khối này bằng lời của họ.</div>
+      <div class="qslot"><b>Chỗ cho lời học viên thứ hai</b>Một người đã mở bán được đáng giá hơn mười lời khen. Ảnh quầy của họ đặt ở đây.</div>
     </div>
   </div>
 </section>
@@ -714,7 +746,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
 <section style="padding-top:0">
   <div class="wrap">
     <div class="close-cta">
-      <h2>Còn <span id="so-suat-2">3</span> suất đợt đầu</h2>
+      <h2 id="close-h">Còn <span id="so-suat-2">3</span> suất đợt đầu</h2>
       <p>Học một ngày và sáng hôm sau, tại bếp đang làm hàng. Mang về công thức, quy trình, và bảng giá vốn của chính mô hình bạn định mở.</p>
       <a class="btn" href="#dang-ky">Giữ suất học</a>
     </div>
@@ -736,7 +768,6 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
   const $ = (s) => document.querySelector(s);
   const set = (sel, val) => { const el = $(sel); if (el) el.textContent = val || '—'; };
 
-  /* ---------- cấu hình vào trang (textContent, không bao giờ innerHTML) ---------- */
   const B = C.BANK || {};
   set('#bank-nh',  B.ngan_hang);
   set('#bank-stk', B.so_tai_khoan);
@@ -752,18 +783,22 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
     set('#so-suat-2', String(suat));
   } else {
     set('#chip-text', 'Đang mở nhận học');
-    const s = $('#suat-dau'); if (s) s.style.display = 'none';
-    const c = $('.close-cta h2'); if (c) c.textContent = 'Bắt đầu từ một mẻ xôi của chính bạn';
+    set('#badge-suat', 'Một kèm một');
+    set('#close-h', 'Bắt đầu từ một mẻ xôi của chính bạn');
+    const w = $('#suat-dau .was'); if (w) w.style.display = 'none';
+    const a = $('#suat-dau .amt b'); if (a) a.textContent = '15.000.000đ';
+    const s = $('#suat-dau .amt small'); if (s) s.style.display = 'none';
+    const n = $('#suat-dau .notin'); if (n) n.style.display = 'none';
   }
 
-  /* ---------- ảnh chưa có thì hiện ô hướng dẫn ---------- */
+  /* ảnh chưa có thì hiện ô hướng dẫn */
   document.querySelectorAll('.ph img').forEach(img => {
     const mark = () => img.closest('.ph').classList.add('empty');
     img.addEventListener('error', mark);
     if (img.complete && img.naturalWidth === 0) mark();
   });
 
-  /* ---------- gửi đăng ký ---------- */
+  /* gửi đăng ký */
   const ready = !!(
     C.SUPABASE_URL && C.SUPABASE_ANON_KEY &&
     C.SUPABASE_URL.indexOf('THAY-BANG') === -1 &&
@@ -773,10 +808,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
   const form = $('#form-dk'), btn = $('#btn-submit');
   const okBox = $('#msg-ok'), errBox = $('#msg-err'), hint = $('#state-hint');
 
-  if (!ready) {
-    hint.textContent = 'Chưa nối cơ sở dữ liệu — xem README.md.';
-    btn.disabled = true;
-  }
+  if (!ready) { hint.textContent = 'Chưa nối cơ sở dữ liệu — xem README.md.'; btn.disabled = true; }
 
   const show = (box, text) => { box.textContent = text; box.classList.add('show'); };
   const hide = () => { okBox.classList.remove('show'); errBox.classList.remove('show'); };
@@ -803,7 +835,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
     if (row.zalo.replace(/\D/g, '').length < 8) {
       show(errBox, 'Số Zalo chưa đúng. Bạn kiểm tra lại giúp tôi nhé.'); $('#zalo').focus(); return;
     }
-    if (!row.goi) { show(errBox, 'Bạn chưa chọn lớp hoặc dịch vụ.'); $('#goi').focus(); return; }
+    if (!row.goi) { show(errBox, 'Bạn chưa chọn gói.'); $('#goi').focus(); return; }
     if (row.goi.indexOf('đợt đầu') !== -1 && !row.dong_y_ghi_hinh) {
       show(errBox, 'Suất đợt đầu cần bạn đồng ý cho ghi hình. Nếu không thoải mái, bạn chọn suất 15.000.000đ nhé.');
       $('#dong_y_ghi_hinh').focus(); return;
