@@ -185,6 +185,34 @@ textarea{min-height:82px;resize:vertical}
 .bank dt{color:var(--muted);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;padding-top:2px}
 .bank dd{margin:0;font-weight:800;font-variant-numeric:tabular-nums}
 
+/* ---------- o thanh toan ---------- */
+.pay{margin-top:20px;border:2px solid var(--caramel);border-radius:var(--r);background:var(--paper);overflow:hidden}
+.pay[hidden]{display:none}
+.pay-head{display:flex;gap:13px;align-items:flex-start;background:var(--accent-soft);padding:17px 20px;border-bottom:1px solid var(--line)}
+.pay-head svg{color:var(--ok);flex:none;margin-top:2px}
+.pay-head b{display:block;font-size:15px;font-weight:800}
+.pay-head p{margin:3px 0 0;font-size:13px;color:var(--muted)}
+.pay-grid{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:24px;padding:22px 20px}
+.pay-qr{text-align:center}
+.pay-qr img{width:100%;border:1px solid var(--line);border-radius:var(--r);background:#fff}
+.pay-qr .hint{margin:9px 0 0;text-align:center}
+.pay-info{display:grid;gap:15px;align-content:start}
+.pf{display:grid;gap:5px}
+.pf.hi{background:var(--soft);border-left:3px solid var(--caramel);padding:12px 14px;border-radius:0 var(--r) var(--r) 0}
+.pf-lb{font-size:10.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+.pf-lb em{color:var(--bad);font-style:normal}
+.pf-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.pf-row b{font-size:21px;font-weight:800;letter-spacing:-.5px;font-variant-numeric:tabular-nums;word-break:break-all}
+.pf-sub{font-size:12.5px;color:var(--muted)}
+.pf-note{margin:7px 0 0;font-size:12.5px;color:var(--muted);line-height:1.55}
+.cp{border:1px solid var(--line);background:var(--paper);color:var(--accent);border-radius:2px;
+  padding:6px 11px;font-size:11.5px;font-weight:800;flex:none}
+.cp:hover{background:var(--accent-soft)}
+.cp.done{background:var(--ok-bg);color:var(--ok);border-color:#c6ddb9}
+.pay-foot{margin:0;padding:15px 20px;border-top:1px solid var(--line);background:var(--soft);
+  font-size:12.5px;color:var(--muted);line-height:1.6}
+@media (max-width:620px){.pay-grid{grid-template-columns:1fr;gap:18px}.pay-qr{max-width:240px;margin:0 auto}}
+
 /* ---------- faq / footer ---------- */
 details{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:15px 18px;margin-bottom:9px}
 summary{cursor:pointer;font-weight:700;font-size:14px;list-style:none;display:flex;
@@ -286,16 +314,16 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
 <section style="padding-bottom:0">
   <div class="wrap">
     <div class="photos">
-      <figure class="ph" data-hint="Ảnh 1 — bếp đang nấu, nồi xôi lớn. Tên file: anh/bep-1.jpg">
-        <img src="anh/bep-1.jpg" alt="Bếp tổng Tiệm Xôi Mềm đang nấu xôi" loading="lazy">
+      <figure class="ph" data-hint="Ảnh 1 — bếp đang nấu, nồi xôi lớn. Tên file: bep-1.jpg">
+        <img src="bep-1.jpg" alt="Bếp tổng Tiệm Xôi Mềm đang nấu xôi" loading="lazy">
         <figcaption>Bếp tổng — nơi lớp học diễn ra.</figcaption>
       </figure>
-      <figure class="ph" data-hint="Ảnh 2 — cận phần xôi thành phẩm. Tên file: anh/bep-2.jpg">
-        <img src="anh/bep-2.jpg" alt="Phần xôi thành phẩm" loading="lazy">
+      <figure class="ph" data-hint="Ảnh 2 — cận phần xôi thành phẩm. Tên file: bep-2.jpg">
+        <img src="bep-2.jpg" alt="Phần xôi thành phẩm" loading="lazy">
         <figcaption>Thành phẩm — thứ bạn sẽ làm được.</figcaption>
       </figure>
-      <figure class="ph" data-hint="Ảnh 3 — tay đang gói xôi hoặc topping. Tên file: anh/bep-3.jpg">
-        <img src="anh/bep-3.jpg" alt="Đóng gói phần xôi" loading="lazy">
+      <figure class="ph" data-hint="Ảnh 3 — tay đang gói xôi hoặc topping. Tên file: bep-3.jpg">
+        <img src="bep-3.jpg" alt="Đóng gói phần xôi" loading="lazy">
         <figcaption>Đóng gói — phần nhiều người làm sai nhất.</figcaption>
       </figure>
     </div>
@@ -312,13 +340,13 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
     </div>
 
     <!-- GÓI 1 -->
-    <article class="pkg">
+    <article class="pkg" data-goi="lop_xoi">
       <div class="pkg-top">
         <div>
           <h3>Lớp xôi xéo</h3>
           <p class="for">Dành cho người muốn làm chủ món xôi nền trước khi tính chuyện bán.</p>
         </div>
-        <div class="amt"><b>5.000.000đ</b></div>
+        <div class="amt"><b data-gia="lop_xoi">5.000.000đ</b></div>
       </div>
       <p class="lb">Học gì</p>
       <ul class="gets two">
@@ -338,13 +366,13 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
     </article>
 
     <!-- GÓI 2 -->
-    <article class="pkg">
+    <article class="pkg" data-goi="lop_topping">
       <div class="pkg-top">
         <div>
           <h3>Lớp topping</h3>
           <p class="for">Dành cho người đã nấu được xôi, cần thêm món ăn kèm để nâng giá bán.</p>
         </div>
-        <div class="amt"><b>1.500.000đ</b><small>mỗi món · học hết 4 món = 6.000.000đ</small></div>
+        <div class="amt"><b data-gia="topping_mon">1.500.000đ</b><small>mỗi món · học hết 4 món = <span data-gia="topping_4mon">6.000.000đ</span></small></div>
       </div>
       <p class="lb">Học gì</p>
       <ul class="gets two">
@@ -362,13 +390,13 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
     </article>
 
     <!-- GÓI 3 -->
-    <article class="pkg">
+    <article class="pkg" data-goi="combo">
       <div class="pkg-top">
         <div>
           <h3>Combo xôi xéo + 4 topping <span class="badge">Nên chọn</span></h3>
           <p class="for">Dành cho người chuẩn bị mở bán, muốn có đủ thực đơn ngay từ ngày đầu.</p>
         </div>
-        <div class="amt"><span class="was">11.000.000đ</span><b>8.000.000đ</b><small>tiết kiệm 3.000.000đ</small></div>
+        <div class="amt"><span class="was" data-gia="combo_le">11.000.000đ</span><b data-gia="combo">8.000.000đ</b><small>tiết kiệm <span data-gia="combo_bot">3.000.000đ</span></small></div>
       </div>
       <p class="lb">Gồm trọn Lớp xôi xéo và Lớp topping, học liền mạch</p>
       <div class="tl" style="margin-top:8px">
@@ -393,13 +421,13 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
     </article>
 
     <!-- GÓI 4 — FEATURED -->
-    <article class="pkg feat" id="suat-dau">
+    <article class="pkg feat" id="suat-dau" data-goi="kem11">
       <div class="pkg-top">
         <div>
           <h3>Học kèm 1:1 <span class="badge" id="badge-suat">Đang mở đợt đầu</span></h3>
           <p class="for">Dành cho người muốn được dạy riêng theo đúng mô hình mình định mở. Chỉ có bạn, tôi và người bếp.</p>
         </div>
-        <div class="amt"><span class="was">15.000.000đ</span><b>12.000.000đ</b><small>còn <span id="so-suat">3</span> suất đợt đầu</small></div>
+        <div class="amt"><span class="was" data-gia="kem11">15.000.000đ</span><b data-gia="kem11_dotdau">12.000.000đ</b><small>còn <span id="so-suat">3</span> suất đợt đầu</small></div>
       </div>
       <p class="lb">Gồm gì</p>
       <ul class="gets">
@@ -429,13 +457,13 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       <p class="sub">Dành cho người đã có quán, hoặc muốn mở cho đúng ngay từ đầu. Tôi làm phần tạo cầu — sản phẩm, thương hiệu, nội dung, vận hành. Tôi không nhận phần tài chính và dòng tiền.</p>
     </div>
 
-    <article class="pkg">
+    <article class="pkg" data-goi="goroi">
       <div class="pkg-top">
         <div>
           <h3>Buổi gỡ rối 90 phút</h3>
           <p class="for">Dành cho chủ quán đang vận hành — có khách mà không có lời, hoặc khách không tăng.</p>
         </div>
-        <div class="amt"><b>3.000.000đ</b></div>
+        <div class="amt"><b data-gia="goroi">3.000.000đ</b></div>
       </div>
       <p class="lb">Bạn nhận được</p>
       <ul class="gets">
@@ -452,13 +480,13 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       </div>
     </article>
 
-    <article class="pkg">
+    <article class="pkg" data-goi="dungquan">
       <div class="pkg-top">
         <div>
           <h3>Dựng quán xôi</h3>
           <p class="for">Dành cho người sắp mở, muốn quán chạy đúng quy trình ngay từ ngày đầu.</p>
         </div>
-        <div class="amt"><b>15.000.000đ</b><small>mỗi dự án</small></div>
+        <div class="amt"><b data-gia="dungquan">15.000.000đ</b><small>mỗi dự án</small></div>
       </div>
       <p class="lb">Bàn giao</p>
       <ul class="gets two">
@@ -471,13 +499,13 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       </div>
     </article>
 
-    <article class="pkg">
+    <article class="pkg" data-goi="thuonghieu">
       <div class="pkg-top">
         <div>
           <h3>Dựng thương hiệu &amp; nội dung</h3>
           <p class="for">Dành cho quán đã có sản phẩm tốt nhưng chưa ai biết, hoặc hình ảnh chưa ra tiền.</p>
         </div>
-        <div class="amt"><b>15.000.000đ</b><small>mỗi dự án</small></div>
+        <div class="amt"><b data-gia="thuonghieu">15.000.000đ</b><small>mỗi dự án</small></div>
       </div>
       <p class="lb">Bàn giao</p>
       <ul class="gets two">
@@ -492,13 +520,13 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       </div>
     </article>
 
-    <article class="pkg">
+    <article class="pkg" data-goi="az">
       <div class="pkg-top">
         <div>
           <h3>Gói A→Z <span class="badge">Trọn gói</span></h3>
           <p class="for">Dành cho người muốn mở một quán xôi và cần làm cùng từ đầu đến khi bán được.</p>
         </div>
-        <div class="amt"><span class="was">45.000.000đ</span><b>40.000.000đ</b><small>trong 8 tuần</small></div>
+        <div class="amt"><span class="was" data-gia="az_le">45.000.000đ</span><b data-gia="az">40.000.000đ</b><small>trong 8 tuần</small></div>
       </div>
       <p class="lb">Gồm trọn ba gói</p>
       <ul class="gets">
@@ -515,13 +543,13 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       </div>
     </article>
 
-    <article class="pkg">
+    <article class="pkg" data-goi="dicung">
       <div class="pkg-top">
         <div>
           <h3>Đi cùng hàng tháng</h3>
           <p class="for">Dành cho người đã qua buổi gỡ rối hoặc đã xong dự án, muốn giữ nhịp thay vì tự xoay.</p>
         </div>
-        <div class="amt"><b>10.000.000đ</b><small>mỗi tháng</small></div>
+        <div class="amt"><b data-gia="dicung">10.000.000đ</b><small>mỗi tháng</small></div>
       </div>
       <p class="lb">Mỗi tháng</p>
       <ul class="gets">
@@ -628,25 +656,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
         <div class="f2">
           <div class="field">
             <label for="goi">Bạn quan tâm gói nào <span class="req">*</span></label>
-            <select id="goi">
-              <option value="">— Chọn —</option>
-              <optgroup label="Lớp học">
-                <option>Học kèm 1:1 — suất đợt đầu 12.000.000đ</option>
-                <option>Combo xôi xéo + 4 topping — 8.000.000đ</option>
-                <option>Lớp xôi xéo — 5.000.000đ</option>
-                <option>Lớp topping, 4 món — 6.000.000đ</option>
-                <option>Lớp topping lẻ — 1.500.000đ/món</option>
-                <option>Học kèm 1:1 — 15.000.000đ</option>
-              </optgroup>
-              <optgroup label="Tư vấn &amp; làm cùng">
-                <option>Buổi gỡ rối 90 phút — 3.000.000đ</option>
-                <option>Dựng quán xôi — 15.000.000đ</option>
-                <option>Dựng thương hiệu &amp; nội dung — 15.000.000đ</option>
-                <option>Gói A→Z — 40.000.000đ</option>
-                <option>Đi cùng hàng tháng — 10.000.000đ/tháng</option>
-              </optgroup>
-              <option>Chưa biết, nhờ tư vấn giúp</option>
-            </select>
+            <select id="goi"><option value="">— Chọn —</option></select>
           </div>
           <div class="field">
             <label for="ngay_mong_muon">Muốn bắt đầu khoảng nào <span class="hint">(không bắt buộc)</span></label>
@@ -695,14 +705,53 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
         </div>
       </form>
 
-      <div class="bank">
+      <div class="bank" id="bank-box">
         <dl>
           <dt>Ngân hàng</dt><dd id="bank-nh">—</dd>
           <dt>Số tài khoản</dt><dd id="bank-stk">—</dd>
           <dt>Chủ tài khoản</dt><dd id="bank-ctk">—</dd>
-          <dt>Nội dung</dt><dd id="bank-nd">—</dd>
         </dl>
-        <p class="hint" style="margin:16px 0 0">Suất được giữ khi đã chuyển khoản. Sau khi chuyển, bạn không cần làm gì thêm — tôi sẽ kết bạn Zalo với bạn trong 24 giờ.</p>
+        <p class="hint" style="margin:16px 0 0">Điền form ở trên trước — sau khi gửi, mã QR và nội dung chuyển khoản dành riêng cho bạn sẽ hiện ra ngay đây.</p>
+      </div>
+
+      <!-- Ô THANH TOÁN — hiện sau khi gửi form -->
+      <div class="pay" id="thanh-toan" hidden>
+        <div class="pay-head">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          <div>
+            <b>Đã nhận đăng ký của bạn</b>
+            <p>Còn một bước nữa: chuyển khoản để giữ suất.</p>
+          </div>
+        </div>
+
+        <div class="pay-grid">
+          <div class="pay-qr">
+            <img id="qr-img" src="" alt="Mã QR chuyển khoản">
+            <p class="hint">Mở app ngân hàng → quét mã này</p>
+          </div>
+
+          <div class="pay-info">
+            <div class="pf">
+              <span class="pf-lb">Số tiền</span>
+              <div class="pf-row"><b id="pay-amount">—</b><button type="button" class="cp" data-copy="pay-amount-raw">Copy</button></div>
+              <span id="pay-amount-raw" hidden></span>
+            </div>
+
+            <div class="pf hi">
+              <span class="pf-lb">Nội dung chuyển khoản <em>— quan trọng</em></span>
+              <div class="pf-row"><b id="pay-code">—</b><button type="button" class="cp" data-copy="pay-code">Copy</button></div>
+              <p class="pf-note">Ghi đúng nội dung này để tôi biết khoản tiền là của bạn. Thiếu nó, tôi sẽ không biết ai vừa chuyển.</p>
+            </div>
+
+            <div class="pf">
+              <span class="pf-lb">Số tài khoản</span>
+              <div class="pf-row"><b id="pay-stk">—</b><button type="button" class="cp" data-copy="pay-stk">Copy</button></div>
+              <span class="pf-sub" id="pay-bank">—</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="pay-foot">Chuyển khoản xong bạn không cần làm gì thêm — tôi sẽ kết bạn Zalo với bạn trong 24 giờ để chốt ngày học. Nếu quá 24 giờ chưa thấy, nhắn Zalo cho tôi: <b id="pay-zalo">—</b></p>
       </div>
     </div>
   </div>
@@ -764,20 +813,37 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
 <script>
 (() => {
   'use strict';
-  const C = window.MEM_CONFIG || {};
-  const $ = (s) => document.querySelector(s);
-  const set = (sel, val) => { const el = $(sel); if (el) el.textContent = val || '—'; };
+  const C   = window.MEM_CONFIG || {};
+  const GIA = C.gia || {};
+  const HIEN= C.hienGoi || {};
+  const NH  = C.nganHang || {};
+  const LH  = C.lienHe || {};
+  const $   = (s) => document.querySelector(s);
+  const $$  = (s) => Array.from(document.querySelectorAll(s));
+  const set = (sel, v) => { const el = $(sel); if (el) el.textContent = (v === 0 || v) ? v : '—'; };
+  const tien = (n) => Number(n || 0).toLocaleString('vi-VN') + 'đ';
 
-  const B = C.BANK || {};
-  set('#bank-nh',  B.ngan_hang);
-  set('#bank-stk', B.so_tai_khoan);
-  set('#bank-ctk', B.chu_tai_khoan);
-  set('#bank-nd',  B.noi_dung);
-  set('#ft-zalo',  C.ZALO_SO);
-  set('#ft-email', C.EMAIL);
+  /* ---------- giá ---------- */
+  const dx = {
+    combo_le:  (GIA.lop_xoi || 0) + (GIA.topping_4mon || 0),
+    combo_bot: (GIA.lop_xoi || 0) + (GIA.topping_4mon || 0) - (GIA.combo || 0),
+    az_le:     (GIA.kem11 || 0) + (GIA.dungquan || 0) + (GIA.thuonghieu || 0)
+  };
+  $$('[data-gia]').forEach(el => {
+    const k = el.getAttribute('data-gia');
+    const v = (k in GIA) ? GIA[k] : dx[k];
+    if (v != null) el.textContent = tien(v);
+  });
 
-  const suat = Number(C.SUAT_CON_LAI);
-  if (Number.isFinite(suat) && suat > 0) {
+  /* ---------- bật / tắt gói ---------- */
+  $$('[data-goi]').forEach(el => {
+    if (HIEN[el.getAttribute('data-goi')] === false) el.remove();
+  });
+
+  /* ---------- số suất ---------- */
+  const suat = Number(C.suatConLai);
+  const conSuat = Number.isFinite(suat) && suat > 0;
+  if (conSuat) {
     set('#chip-text', 'Còn ' + suat + ' suất đợt đầu');
     set('#so-suat', String(suat));
     set('#so-suat-2', String(suat));
@@ -785,45 +851,115 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
     set('#chip-text', 'Đang mở nhận học');
     set('#badge-suat', 'Một kèm một');
     set('#close-h', 'Bắt đầu từ một mẻ xôi của chính bạn');
-    const w = $('#suat-dau .was'); if (w) w.style.display = 'none';
-    const a = $('#suat-dau .amt b'); if (a) a.textContent = '15.000.000đ';
-    const s = $('#suat-dau .amt small'); if (s) s.style.display = 'none';
-    const n = $('#suat-dau .notin'); if (n) n.style.display = 'none';
+    const w = $('#suat-dau .was'); if (w) w.remove();
+    const b = $('#suat-dau .amt b'); if (b) b.textContent = tien(GIA.kem11);
+    const s = $('#suat-dau .amt small'); if (s) s.remove();
+    const n = $('#suat-dau .notin'); if (n) n.remove();
   }
 
-  /* ảnh chưa có thì hiện ô hướng dẫn */
-  document.querySelectorAll('.ph img').forEach(img => {
+  /* ---------- nội dung sửa được ---------- */
+  if (C.hero) {
+    set('.hero h1', C.hero.tieuDe);
+    set('.hero p',  C.hero.moTa);
+  }
+  if (Array.isArray(C.nguoiDay)) {
+    const box = $('#nguoi-day .card');
+    if (box) {
+      $$('#nguoi-day .card p').forEach((p, i) => { if (i > 0) p.remove(); });
+      C.nguoiDay.forEach(t => { const p = document.createElement('p'); p.textContent = t; box.appendChild(p); });
+    }
+  }
+
+  set('#bank-nh',  NH.tenNganHang);
+  set('#bank-stk', NH.soTaiKhoan);
+  set('#bank-ctk', NH.chuTaiKhoan);
+  set('#ft-zalo',  LH.zalo);
+  set('#ft-email', LH.email);
+  set('#pay-zalo', LH.zalo);
+
+  /* ---------- danh sách gói trong form ---------- */
+  const TEN = {
+    kem11_dotdau: ['Học kèm 1:1 — suất đợt đầu', 'kem11'],
+    combo:        ['Combo xôi xéo + 4 topping',  'combo'],
+    lop_xoi:      ['Lớp xôi xéo',                'lop_xoi'],
+    topping_4mon: ['Lớp topping — cả 4 món',     'lop_topping'],
+    topping_mon:  ['Lớp topping — lẻ từng món',  'lop_topping'],
+    kem11:        ['Học kèm 1:1',                'kem11'],
+    goroi:        ['Buổi gỡ rối 90 phút',        'goroi'],
+    dungquan:     ['Dựng quán xôi',              'dungquan'],
+    thuonghieu:   ['Dựng thương hiệu & nội dung','thuonghieu'],
+    az:           ['Gói A→Z',                    'az'],
+    dicung:       ['Đi cùng hàng tháng',         'dicung']
+  };
+  const NHOM = [
+    ['Lớp học', ['kem11_dotdau','combo','lop_xoi','topping_4mon','topping_mon','kem11']],
+    ['Tư vấn & làm cùng', ['goroi','dungquan','thuonghieu','az','dicung']]
+  ];
+  const sel = $('#goi');
+  NHOM.forEach(([ten, keys]) => {
+    const g = document.createElement('optgroup'); g.label = ten;
+    keys.forEach(k => {
+      if (HIEN[TEN[k][1]] === false) return;
+      if (k === 'kem11_dotdau' && !conSuat) return;
+      const o = document.createElement('option');
+      o.value = k;
+      o.textContent = TEN[k][0] + ' — ' + tien(GIA[k]) + (k === 'dicung' ? '/tháng' : '');
+      g.appendChild(o);
+    });
+    if (g.children.length) sel.appendChild(g);
+  });
+  const oK = document.createElement('option');
+  oK.value = 'chua_biet'; oK.textContent = 'Chưa biết, nhờ tư vấn giúp';
+  sel.appendChild(oK);
+
+  /* ---------- ảnh chưa có ---------- */
+  $$('.ph img').forEach(img => {
     const mark = () => img.closest('.ph').classList.add('empty');
     img.addEventListener('error', mark);
     if (img.complete && img.naturalWidth === 0) mark();
   });
 
-  /* gửi đăng ký */
-  const ready = !!(
-    C.SUPABASE_URL && C.SUPABASE_ANON_KEY &&
-    C.SUPABASE_URL.indexOf('THAY-BANG') === -1 &&
-    C.SUPABASE_ANON_KEY.indexOf('THAY-BANG') === -1
-  );
+  /* ---------- nút copy ---------- */
+  document.addEventListener('click', async (e) => {
+    const b = e.target.closest('.cp'); if (!b) return;
+    const src = document.getElementById(b.getAttribute('data-copy'));
+    if (!src) return;
+    const txt = (src.textContent || '').trim();
+    try { await navigator.clipboard.writeText(txt); }
+    catch (_) {
+      const ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); } catch (__) {}
+      ta.remove();
+    }
+    const old = b.textContent;
+    b.textContent = 'Đã copy'; b.classList.add('done');
+    setTimeout(() => { b.textContent = old; b.classList.remove('done'); }, 1800);
+  });
 
+  /* ---------- gửi đăng ký ---------- */
+  const SB = C.supabase || {};
   const form = $('#form-dk'), btn = $('#btn-submit');
-  const okBox = $('#msg-ok'), errBox = $('#msg-err'), hint = $('#state-hint');
+  const errBox = $('#msg-err'), okBox = $('#msg-ok'), hint = $('#state-hint');
+  const show = (box, t) => { box.textContent = t; box.classList.add('show'); };
 
-  if (!ready) { hint.textContent = 'Chưa nối cơ sở dữ liệu — xem README.md.'; btn.disabled = true; }
-
-  const show = (box, text) => { box.textContent = text; box.classList.add('show'); };
-  const hide = () => { okBox.classList.remove('show'); errBox.classList.remove('show'); };
+  const maDoiSoat = (zalo) => {
+    const d = (zalo || '').replace(/\D/g, '');
+    return 'XOI ' + (d.slice(-4) || '0000');
+  };
 
   form.addEventListener('submit', async (ev) => {
     ev.preventDefault();
-    hide();
-    if (!ready) return;
+    okBox.classList.remove('show'); errBox.classList.remove('show');
 
     const v = (id) => ($(id).value || '').trim();
+    const key = v('#goi');
     const row = {
       ho_ten:          v('#ho_ten').slice(0, 100),
       zalo:            v('#zalo').slice(0, 20),
       email:           v('#email').slice(0, 120) || null,
-      goi:             v('#goi').slice(0, 120),
+      goi:             (key && TEN[key] ? TEN[key][0] + ' — ' + tien(GIA[key]) : 'Chưa biết, nhờ tư vấn').slice(0, 120),
       ngay_mong_muon:  v('#ngay_mong_muon').slice(0, 100) || null,
       dia_diem_mo:     v('#dia_diem_mo').slice(0, 600) || null,
       da_tung_nau:     v('#da_tung_nau').slice(0, 60) || null,
@@ -835,45 +971,74 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
     if (row.zalo.replace(/\D/g, '').length < 8) {
       show(errBox, 'Số Zalo chưa đúng. Bạn kiểm tra lại giúp tôi nhé.'); $('#zalo').focus(); return;
     }
-    if (!row.goi) { show(errBox, 'Bạn chưa chọn gói.'); $('#goi').focus(); return; }
-    if (row.goi.indexOf('đợt đầu') !== -1 && !row.dong_y_ghi_hinh) {
-      show(errBox, 'Suất đợt đầu cần bạn đồng ý cho ghi hình. Nếu không thoải mái, bạn chọn suất 15.000.000đ nhé.');
+    if (!key) { show(errBox, 'Bạn chưa chọn gói.'); $('#goi').focus(); return; }
+    if (key === 'kem11_dotdau' && !row.dong_y_ghi_hinh) {
+      show(errBox, 'Suất đợt đầu cần bạn đồng ý cho ghi hình. Nếu không thoải mái, bạn chọn suất ' + tien(GIA.kem11) + ' nhé.');
       $('#dong_y_ghi_hinh').focus(); return;
     }
 
+    const ma = maDoiSoat(row.zalo);
     btn.disabled = true;
-    const old = btn.textContent;
+    const nhan = btn.textContent;
     btn.textContent = 'Đang gửi…';
     hint.textContent = '';
 
-    const fail = () => show(errBox, 'Chưa gửi được. Bạn nhắn Zalo cho tôi nhé: ' + (C.ZALO_SO || ''));
-    const timer = setTimeout(() => {
-      btn.disabled = false; btn.textContent = old;
-      show(errBox, 'Mạng chậm quá. Bạn thử lại, hoặc nhắn Zalo cho tôi: ' + (C.ZALO_SO || ''));
-    }, 12000);
+    let luuDuoc = false;
 
-    try {
-      const res = await fetch(C.SUPABASE_URL + '/rest/v1/dang_ky', {
-        method: 'POST',
-        headers: {
-          'apikey': C.SUPABASE_ANON_KEY,
-          'Authorization': 'Bearer ' + C.SUPABASE_ANON_KEY,
-          'Content-Type': 'application/json',
-          'Prefer': 'return=minimal'
-        },
-        body: JSON.stringify(row)
-      });
-      clearTimeout(timer);
-      btn.disabled = false; btn.textContent = old;
-      if (!res.ok) { fail(); return; }
-      form.reset();
-      show(okBox, 'Đã nhận đăng ký của bạn. Bước tiếp theo: chuyển khoản theo thông tin ngay dưới đây — suất được giữ khi đã chuyển khoản. Tôi sẽ kết bạn Zalo với bạn trong 24 giờ.');
-      okBox.scrollIntoView({ block: 'center' });
-    } catch (e) {
-      clearTimeout(timer);
-      btn.disabled = false; btn.textContent = old;
-      fail();
+    /* 1. Google Sheet + mail (nếu đã nối) */
+    if (C.appsScriptUrl) {
+      try {
+        await fetch(C.appsScriptUrl, {
+          method: 'POST', mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(Object.assign({}, row, { ma_doi_soat: ma, so_tien: GIA[key] || 0 }))
+        });
+        luuDuoc = true;
+      } catch (_) {}
     }
+
+    /* 2. Supabase — bản sao lưu */
+    if (SB.url && SB.key) {
+      try {
+        const res = await fetch(SB.url + '/rest/v1/dang_ky', {
+          method: 'POST',
+          headers: {
+            apikey: SB.key, Authorization: 'Bearer ' + SB.key,
+            'Content-Type': 'application/json', Prefer: 'return=minimal'
+          },
+          body: JSON.stringify(row)
+        });
+        if (res.ok) luuDuoc = true;
+      } catch (_) {}
+    }
+
+    btn.disabled = false; btn.textContent = nhan;
+
+    if (!luuDuoc) {
+      show(errBox, 'Chưa gửi được. Bạn nhắn Zalo cho tôi nhé: ' + (LH.zalo || ''));
+      return;
+    }
+
+    /* ---- hiện ô thanh toán ---- */
+    const soTien = GIA[key] || 0;
+    const pay = $('#thanh-toan');
+    set('#pay-code',  ma);
+    set('#pay-stk',   NH.soTaiKhoan);
+    set('#pay-bank',  (NH.tenNganHang || '') + ' · ' + (NH.chuTaiKhoan || ''));
+    if (soTien > 0) {
+      set('#pay-amount', tien(soTien));
+      set('#pay-amount-raw', String(soTien));
+    } else {
+      set('#pay-amount', 'Tôi sẽ báo sau khi trao đổi');
+      const r = $('#pay-amount').parentElement.querySelector('.cp'); if (r) r.remove();
+    }
+    const qr = $('#qr-img');
+    if (NH.anhQR) { qr.src = NH.anhQR; } else { qr.closest('.pay-qr').remove(); }
+
+    form.hidden = true;
+    const bank = $('#bank-box'); if (bank) bank.hidden = true;
+    pay.hidden = false;
+    pay.scrollIntoView({ block: 'start', behavior: 'smooth' });
   });
 })();
 </script>
