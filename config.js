@@ -13,7 +13,7 @@ window.MEM_CONFIG = {
     "key": "sb_publishable_vxQjtOpsCnzlE_lSMOte5A_1Y9zBewf"
   },
 
-  "appsScriptUrl": "",
+  "appsScriptUrl": "https://script.google.com/macros/s/AKfycbwYBVrhpnAYPLN35v6C8EcNmgaB7LuvJptZxu3-AHcgevd5tXAQlbQz5TAqJvpfS6Xp5g/exec",
 
   "lienHe": {
     "zalo": "09xx xxx xxx",
