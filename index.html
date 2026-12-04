@@ -352,6 +352,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       <ul class="gets two">
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Chọn gạo, nhận biết gạo tốt, tỉ lệ và thời gian ngâm</span></li>
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Đồ xôi dẻo đều, không khô không nhão</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Làm đậu xanh xôi xéo — đánh tơi, nắm khuôn, cắt lát đẹp</span></li>
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Tạo màu tự nhiên, các mẻ giống nhau</span></li>
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Đóng gói đi app 30 phút vẫn ngon, không hấp hơi</span></li>
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Bảo quản, hâm lại, nấu trước bao nhiêu là vừa</span></li>
@@ -434,7 +435,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Toàn bộ nội dung Combo xôi xéo + 4 topping, dạy riêng một kèm một</span></li>
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Điều chỉnh công thức và quy trình theo đúng mô hình bạn định mở</span></li>
         <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span>Bảng giá vốn tính riêng cho mặt bằng và giá nguyên liệu của bạn</span></li>
-        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><b>Tặng kèm</b> một buổi gỡ rối 90 phút sau khi bạn mở bán (trị giá 3.000.000đ)</span></li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg><span><b>Tặng kèm</b> một buổi tư vấn 90 phút cho riêng mô hình của bạn — chọn mặt bằng, định giá bán, cách bán giai đoạn đầu (trị giá 3.000.000đ)</span></li>
       </ul>
       <p class="notin"><b>Vì sao giá đợt đầu rẻ hơn.</b> Đổi lại, bạn cho tôi ghi hình quá trình học để làm tư liệu, và kể lại kết quả sau 30 ngày. Nếu không thoải mái với việc ghi hình, bạn chọn suất 15.000.000đ.</p>
       <div class="meta">
@@ -691,10 +692,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
           <textarea id="ghi_chu" maxlength="800"></textarea>
         </div>
 
-        <label class="cbx" for="dong_y_ghi_hinh">
-          <input id="dong_y_ghi_hinh" type="checkbox">
-          <span>Tôi đồng ý cho ghi hình quá trình học để làm tư liệu. <span class="muted">Chỉ bắt buộc với suất 1:1 đợt đầu giá 12.000.000đ.</span></span>
-        </label>
+        
 
         <div class="msg msg-err" id="msg-err" role="alert"></div>
         <div class="msg msg-ok" id="msg-ok" role="status"></div>
@@ -964,7 +962,7 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       dia_diem_mo:     v('#dia_diem_mo').slice(0, 600) || null,
       da_tung_nau:     v('#da_tung_nau').slice(0, 60) || null,
       ghi_chu:         v('#ghi_chu').slice(0, 800) || null,
-      dong_y_ghi_hinh: $('#dong_y_ghi_hinh').checked
+      dong_y_ghi_hinh: false
     };
 
     if (!row.ho_ten) { show(errBox, 'Bạn chưa điền họ tên.'); $('#ho_ten').focus(); return; }
@@ -972,10 +970,6 @@ footer p{margin:6px 0 0;font-size:13px;color:rgba(220,198,167,.75)}
       show(errBox, 'Số Zalo chưa đúng. Bạn kiểm tra lại giúp tôi nhé.'); $('#zalo').focus(); return;
     }
     if (!key) { show(errBox, 'Bạn chưa chọn gói.'); $('#goi').focus(); return; }
-    if (key === 'kem11_dotdau' && !row.dong_y_ghi_hinh) {
-      show(errBox, 'Suất đợt đầu cần bạn đồng ý cho ghi hình. Nếu không thoải mái, bạn chọn suất ' + tien(GIA.kem11) + ' nhé.');
-      $('#dong_y_ghi_hinh').focus(); return;
-    }
 
     const ma = maDoiSoat(row.zalo);
     btn.disabled = true;

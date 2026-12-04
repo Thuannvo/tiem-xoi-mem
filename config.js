@@ -27,7 +27,7 @@ window.MEM_CONFIG = {
     "anhQR": "qr.jpg"
   },
 
-  "suatConLai": 3,
+  "suatConLai": 0,
 
   "hero": {
     "tieuDe": "Học nấu xôi để bán, ngay trong bếp đang làm hàng mỗi ngày.",
