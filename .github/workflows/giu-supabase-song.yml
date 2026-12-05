@@ -1,0 +1,29 @@
+# Giữ project Supabase không bị tạm dừng vì không hoạt động.
+# Gói Free của Supabase cho project ngủ nếu 7 ngày không có truy vấn nào.
+# File này chạy trên máy chủ GitHub, không cần máy của bạn bật.
+# Muốn chạy thử ngay: tab Actions trên GitHub > chọn workflow này > Run workflow.
+
+name: Giu Supabase song
+
+on:
+  schedule:
+    # 02:17 UTC mỗi ngày = 09:17 giờ Việt Nam
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping Supabase quanxoinho
+        env:
+          KEY: sb_publishable_vxQjtOpsCnzlE_lSMOte5A_1Y9zBewf
+          URL: https://kincuqabjkipjnfojmqd.supabase.co/rest/v1/dang_ky?select=id&limit=1
+        run: |
+          CODE=$(curl -s -o /dev/null -w '%{http_code}' -H "apikey: $KEY" -H "Authorization: Bearer $KEY" "$URL")
+          echo "Supabase tra ve ma: $CODE"
+          if [ "$CODE" != "200" ]; then
+            echo "LOI: Supabase khong tra ve 200. Vao supabase.com kiem tra project quanxoinho."
+            exit 1
+          fi
+          echo "OK - project van song."
